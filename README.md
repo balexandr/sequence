@@ -31,4 +31,4 @@ React + Vite · CSS Modules · @dnd-kit (drag and drop) · localStorage · GitHu
 
 ## Puzzles
 
-Puzzles run from **May 12, 2026** onward (234 days, through December 2026), stored in `src/data/puzzles.json` keyed by date. Each entry contains a prompt, the six shuffled items, the correct answer order, and a hint label.
+Puzzles run from **May 12, 2026** onward (324 days, through March 2027), stored in `src/data/puzzles.json` keyed by date. Each entry contains a prompt, the six shuffled items, the correct answer order, and a hint label.
