@@ -15,6 +15,7 @@ import { recordTodayShare, getCompletedTodayCount, buildShareAllText, copyToClip
 import { toLeaderboardScore } from './utils/leaderboardScore';
 import { fetchTodayBoard, findMyRow, wouldQualify } from './utils/leaderboard';
 import { IconCheckmark, IconShare, IconClipboard, IconLeaderboard } from './components/Icons';
+import { recordHistory } from './lib/history';
 
 const HOW_TO_PLAY_KEY = 'sequence-how-to-play-seen';
 
@@ -97,6 +98,7 @@ export default function App() {
     if (gameStatus === 'won' || gameStatus === 'lost') {
       recordGame(dateKey, gameStatus === 'won', attemptNumber, attempts);
       recordTodayShare('sequence', dateKey, generateShareText());
+      recordHistory('sequence', gameStatus, gameStatus === 'won' ? toLeaderboardScore(attemptNumber, elapsedSecondsAtWin).scoreDisplay : 'Out of guesses');
     }
   }, [gameStatus]);
 
