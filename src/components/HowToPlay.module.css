@@ -1,136 +1,76 @@
-.overlay {
-  position: fixed;
-  inset: 0;
-  background: rgba(0, 0, 0, 0.75);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
+/* Tutorial demos. Keyframes live here: CSS Modules rename them. */
+.list { display: flex; flex-direction: column; align-items: center; gap: 8px; width: 210px; }
+.prompt { font-size: 0.66rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); }
+.rows { position: relative; display: flex; flex-direction: column; gap: 6px; width: 100%; }
+
+.row {
   display: flex;
   align-items: center;
-  justify-content: center;
-  z-index: 200;
-  padding: 20px;
-  animation: global(fadeInOverlay) 0.2s ease;
-}
-
-.modal {
-  background: var(--bg-surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-xl);
-  padding: 32px 24px 24px;
-  max-width: 380px;
-  width: 100%;
-  animation: global(slideUp) 0.4s cubic-bezier(0.16, 1, 0.3, 1) both;
-}
-
-.title {
-  font-size: 1.3rem;
-  font-weight: 800;
-  letter-spacing: -0.02em;
-  text-align: center;
-  margin-bottom: 4px;
-}
-
-.intro {
+  gap: 10px;
+  height: 36px;
+  padding: 0 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-hover);
+  background: rgba(255, 255, 255, 0.04);
   font-size: 0.85rem;
-  color: var(--text-secondary);
-  text-align: center;
-  margin-bottom: 24px;
-  font-weight: 500;
+  font-weight: 600;
+  color: var(--text);
+  text-align: left;
+}
+.num { width: 12px; font-weight: 800; color: var(--text-dim); }
+
+/* Card 1: one row lifts and drops two slots down; the rest move up. */
+.dragged { position: relative; z-index: 1; animation: dragged 3.8s var(--ease-out) infinite; }
+@keyframes dragged {
+  0%, 15% { transform: none; box-shadow: none; }
+  25% { transform: scale(1.05); box-shadow: 0 10px 24px rgba(0, 0, 0, 0.5); border-color: var(--accent); }
+  50% { transform: translateY(84px) scale(1.05); box-shadow: 0 10px 24px rgba(0, 0, 0, 0.5); border-color: var(--accent); }
+  58%, 88% { transform: translateY(84px); box-shadow: none; }
+  100% { transform: none; }
+}
+.shiftUp { animation: shiftUp 3.8s var(--ease-out) infinite; }
+@keyframes shiftUp {
+  0%, 28% { transform: none; }
+  48%, 88% { transform: translateY(-42px); }
+  100% { transform: none; }
 }
 
-.steps {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-  margin-bottom: 24px;
+/* Card 2: rows reveal one by one. */
+.right, .wrong { animation: 3.8s var(--ease-spring) infinite both; animation-delay: var(--d); }
+.right { animation-name: right; }
+.wrong { animation-name: wrong; }
+@keyframes right {
+  0%, 4% { border-color: var(--border-hover); background: rgba(255, 255, 255, 0.04); transform: none; }
+  10% { transform: scale(1.04); }
+  14%, 80% { border-color: var(--correct); background: var(--correct-subtle); transform: none; }
+  92%, 100% { border-color: var(--border-hover); background: rgba(255, 255, 255, 0.04); }
+}
+@keyframes wrong {
+  0%, 4% { border-color: var(--border-hover); background: rgba(255, 255, 255, 0.04); transform: none; }
+  8% { transform: translateX(-5px); }
+  12% { transform: translateX(5px); }
+  16%, 80% { border-color: var(--wrong); background: var(--wrong-subtle); transform: none; }
+  92%, 100% { border-color: var(--border-hover); background: rgba(255, 255, 255, 0.04); }
 }
 
-.step {
-  display: flex;
-  gap: 14px;
-  align-items: flex-start;
+/* Card 3: two share-grid rows fill in, second is all green. */
+.tries { display: flex; flex-direction: column; gap: 8px; }
+.tryRow { display: flex; gap: 6px; }
+.sq {
+  width: 26px;
+  height: 26px;
+  border-radius: 6px;
+  animation: sq 4s var(--ease-spring) infinite both;
+  animation-delay: var(--d);
+}
+.sqG { background: var(--correct); }
+.sqR { background: var(--wrong); }
+@keyframes sq {
+  0% { transform: scale(0); }
+  8%, 70% { transform: none; }
+  80%, 100% { transform: scale(0); }
 }
 
-.stepIcon {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-  width: 22px;
-  height: 22px;
-  margin-top: 2px;
-  color: var(--accent);
-}
-
-.stepTitle {
-  font-size: 0.9rem;
-  font-weight: 700;
-  margin-bottom: 2px;
-}
-
-.stepDesc {
-  font-size: 0.8rem;
-  color: var(--text-secondary);
-  line-height: 1.45;
-}
-
-.example {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-md);
-  padding: 14px 16px;
-  margin-bottom: 24px;
-}
-
-.exampleLabel {
-  font-size: 0.7rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--text-dim);
-  margin-bottom: 10px;
-}
-
-.exampleGrid {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-}
-
-.exampleRow {
-  display: flex;
-  gap: 4px;
-}
-
-.cellGreen {
-  width: 24px;
-  height: 24px;
-  border-radius: 5px;
-  background: var(--correct);
-}
-
-.cellRed {
-  width: 24px;
-  height: 24px;
-  border-radius: 5px;
-  background: var(--wrong);
-}
-
-.playButton {
-  width: 100%;
-  padding: 14px;
-  background: var(--accent);
-  color: #fff;
-  font-size: 0.95rem;
-  font-weight: 700;
-  border-radius: var(--radius-md);
-  transition: background 0.15s, transform 0.1s;
-}
-
-.playButton:hover {
-  background: var(--accent-hover);
-}
-
-.playButton:active {
-  transform: scale(0.98);
+@media (prefers-reduced-motion: reduce) {
+  .dragged, .shiftUp, .right, .wrong, .sq { animation: none; }
 }

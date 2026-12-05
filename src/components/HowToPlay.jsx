@@ -1,63 +1,66 @@
-import { IconDrag, IconTarget, IconShare } from './Icons';
+import Tutorial from './Tutorial';
 import styles from './HowToPlay.module.css';
 
-export default function HowToPlay({ onClose }) {
+function Row({ n, label, className = '', style }) {
   return (
-    <div className={styles.overlay} onClick={onClose}>
-      <div className={styles.modal} onClick={(e) => e.stopPropagation()}>
-        <h2 className={styles.title}>How to Play</h2>
-        <p className={styles.intro}>Put the 6 items in the correct order based on the prompt.</p>
+    <div className={`${styles.row} ${className}`} style={style}>
+      {n !== '' && <span className={styles.num}>{n}</span>}
+      <span>{label}</span>
+    </div>
+  );
+}
 
-        <div className={styles.steps}>
-          <div className={styles.step}>
-            <span className={styles.stepIcon}><IconDrag /></span>
-            <div>
-              <p className={styles.stepTitle}>Drag to reorder</p>
-              <p className={styles.stepDesc}>Drag the items up and down to arrange them in what you think is the correct sequence.</p>
-            </div>
-          </div>
-          <div className={styles.step}>
-            <span className={styles.stepIcon}><IconTarget /></span>
-            <div>
-              <p className={styles.stepTitle}>Submit your guess</p>
-              <p className={styles.stepDesc}>Green means correct position. Red means wrong. You get 3 attempts.</p>
-            </div>
-          </div>
-          <div className={styles.step}>
-            <span className={styles.stepIcon}><IconShare /></span>
-            <div>
-              <p className={styles.stepTitle}>Share your result</p>
-              <p className={styles.stepDesc}>After you finish, share your emoji grid with friends.</p>
-            </div>
-          </div>
-        </div>
-
-        <div className={styles.example}>
-          <p className={styles.exampleLabel}>Example result</p>
-          <div className={styles.exampleGrid}>
-            <div className={styles.exampleRow}>
-              <span className={styles.cellGreen} />
-              <span className={styles.cellRed} />
-              <span className={styles.cellRed} />
-              <span className={styles.cellGreen} />
-              <span className={styles.cellGreen} />
-              <span className={styles.cellRed} />
-            </div>
-            <div className={styles.exampleRow}>
-              <span className={styles.cellGreen} />
-              <span className={styles.cellGreen} />
-              <span className={styles.cellGreen} />
-              <span className={styles.cellGreen} />
-              <span className={styles.cellGreen} />
-              <span className={styles.cellGreen} />
-            </div>
-          </div>
-        </div>
-
-        <button className={styles.playButton} onClick={onClose}>
-          Let's play
-        </button>
+// Internet starts on top, gets dragged to the bottom; the others shift up.
+function DragOrder() {
+  return (
+    <div className={styles.list}>
+      <span className={styles.prompt}>Oldest first</span>
+      <div className={styles.rows}>
+        <Row n="" label="Internet" className={styles.dragged} />
+        <Row n="" label="Printing press" className={styles.shiftUp} />
+        <Row n="" label="Telephone" className={styles.shiftUp} />
       </div>
     </div>
   );
+}
+
+// Submit: rows reveal right, right, wrong.
+function Check() {
+  const order = ['Telephone', 'Printing press', 'Internet'];
+  const ok = [false, false, true];
+  return (
+    <div className={styles.list}>
+      <span className={styles.prompt}>Oldest first</span>
+      <div className={styles.rows}>
+        {order.map((label, i) => (
+          <Row key={label} n={i + 1} label={label} className={ok[i] ? styles.right : styles.wrong} style={{ '--d': `${0.4 + i * 0.35}s` }} />
+        ))}
+      </div>
+    </div>
+  );
+}
+
+// Share-grid style: first try has misses, second try is all green.
+function Tries() {
+  const tries = ['gwgwgg', 'gggggg'];
+  return (
+    <div className={styles.tries}>
+      {tries.map((t, r) => (
+        <div key={r} className={styles.tryRow}>
+          {t.split('').map((s, c) => (
+            <span key={c} className={`${styles.sq} ${s === 'g' ? styles.sqG : styles.sqR}`} style={{ '--d': `${r * 1.1 + c * 0.08}s` }} />
+          ))}
+        </div>
+      ))}
+    </div>
+  );
+}
+
+export default function HowToPlay({ onClose }) {
+  const cards = [
+    { demo: <DragOrder />, title: 'Drag into order', text: "Put all 6 in order for today's prompt." },
+    { demo: <Check />, title: 'Submit to check', text: "Green is in the right spot. Red isn't." },
+    { demo: <Tries />, title: 'Three tries', text: 'Fix the red ones. Fewer tries, better score.' },
+  ];
+  return <Tutorial cards={cards} onClose={onClose} />;
 }
