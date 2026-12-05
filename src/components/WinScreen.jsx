@@ -1,23 +1,20 @@
 import { useState, useEffect } from 'react';
 import { IconClose, IconTarget, IconClipboard, IconCheckmark, IconLeaderboard } from './Icons';
 import { copyToClipboard } from '../utils/shareAll';
+import { msUntilNextEtMidnight } from '../utils/game';
 import styles from './WinScreen.module.css';
 
 function getTimeToMidnight() {
-  const now = new Date();
-  const tomorrow = new Date(now);
-  tomorrow.setDate(tomorrow.getDate() + 1);
-  tomorrow.setHours(0, 0, 0, 0);
-  const diff = tomorrow - now;
+  const diff = msUntilNextEtMidnight();
   const hours = Math.floor(diff / 3600000);
   const minutes = Math.floor((diff % 3600000) / 60000);
   const seconds = Math.floor((diff % 60000) / 1000);
   return { hours, minutes, seconds };
 }
 
-export default function WinScreen({ gameStatus, attempts, answer, lastGuess, prompt, puzzleNumber, generateShareText, stats, winPct, onDismiss, onViewLeaderboard }) {
+export default function WinScreen({ gameStatus, attempts, answer, lastGuess, generateShareText, stats, winPct, onDismiss, onViewLeaderboard }) {
   const [copied, setCopied] = useState(false);
-  const [countdown, setCountdown] = useState(getTimeToMidnight());
+  const [countdown, setCountdown] = useState(getTimeToMidnight);
   const [showContent, setShowContent] = useState(false);
 
   useEffect(() => {
@@ -165,7 +162,7 @@ export default function WinScreen({ gameStatus, attempts, answer, lastGuess, pro
           {copied ? <><IconCheckmark /> Copied to clipboard</> : 'Share your result'}
         </button>
 
-        {gameStatus === 'won' && (
+        {won && (
           <button className={styles.leaderboardButton} onClick={onViewLeaderboard}>
             <IconLeaderboard size={16} /> View today's leaderboard
           </button>

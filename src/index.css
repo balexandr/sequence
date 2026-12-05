@@ -129,8 +129,3 @@ button {
   70%  { transform: scale(0.95); }
   100% { transform: scale(1); opacity: 1; }
 }
-
-@keyframes bubbleFloat {
-  0%, 100% { transform: translateX(-16%) scale(0.95); opacity: 0.4; }
-  50%       { transform: translateX(12%) scale(1.04); opacity: 0.65; }
-}

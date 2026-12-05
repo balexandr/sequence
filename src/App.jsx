@@ -16,6 +16,7 @@ import { toLeaderboardScore } from './utils/leaderboardScore';
 import { fetchTodayBoard, findMyRow, wouldQualify } from './utils/leaderboard';
 import { IconCheckmark, IconShare, IconClipboard, IconLeaderboard } from './components/Icons';
 import { recordHistory } from './lib/history';
+import { shouldRecordResult } from './utils/game';
 
 const HOW_TO_PLAY_KEY = 'sequence-how-to-play-seen';
 
@@ -93,22 +94,21 @@ export default function App() {
     try { localStorage.setItem(HOW_TO_PLAY_KEY, '1'); } catch {}
   };
 
-  // Record stats when game ends
+  // End-of-game side effects. Skipped when a reload restores a game whose
+  // result is already in history, so they fire once per day.
   useEffect(() => {
-    if (gameStatus === 'won' || gameStatus === 'lost') {
-      recordGame(dateKey, gameStatus === 'won', attemptNumber, attempts);
-      recordTodayShare('sequence', dateKey, generateShareText());
-      recordHistory('sequence', gameStatus, gameStatus === 'won' ? toLeaderboardScore(attemptNumber, elapsedSecondsAtWin).scoreDisplay : 'Out of guesses');
-    }
-  }, [gameStatus]);
+    if (!shouldRecordResult(gameStatus, history, dateKey)) return;
+    const won = gameStatus === 'won';
+    const pending = won ? toLeaderboardScore(attemptNumber, elapsedSecondsAtWin) : null;
+    recordGame(dateKey, won, attemptNumber, attempts);
+    recordTodayShare('sequence', dateKey, generateShareText());
+    recordHistory('sequence', gameStatus, won ? pending.scoreDisplay : 'Out of guesses');
+    if (!won) return;
 
-  // Auto-opens the leaderboard (initials prompt included) a beat after
-  // a qualifying win, instead of making the player click "today's
-  // leaderboard" to find out they made the cut.
-  useEffect(() => {
-    if (gameStatus !== 'won') return;
+    // Auto-opens the leaderboard (initials prompt included) a beat after
+    // a qualifying win, instead of making the player click "today's
+    // leaderboard" to find out they made the cut.
     const t = setTimeout(() => {
-      const pending = toLeaderboardScore(attemptNumber, elapsedSecondsAtWin);
       fetchTodayBoard('sequence', dateKey).then((board) => {
         if (!board.config) return;
         if (findMyRow('sequence', board.rows)) return;
@@ -120,6 +120,11 @@ export default function App() {
     return () => clearTimeout(t);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [gameStatus]);
+
+  // A new day (midnight rollover with the tab open) gets its own win screen.
+  useEffect(() => {
+    setWinDismissed(false);
+  }, [dateKey]);
 
   useEffect(() => {
     setShareAllCount(getCompletedTodayCount(dateKey));
@@ -228,8 +233,6 @@ export default function App() {
           attempts={attempts}
           answer={puzzle.answer}
           lastGuess={lastGuessOrder}
-          prompt={puzzle.prompt}
-          puzzleNumber={puzzleNumber}
           generateShareText={generateShareText}
           stats={stats}
           winPct={winPct}

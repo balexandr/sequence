@@ -25,7 +25,7 @@
   max-width: 380px;
   width: 100%;
   text-align: center;
-  animation: slideUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) both;
+  animation: global(slideUp) 0.5s cubic-bezier(0.16, 1, 0.3, 1) both;
   animation-delay: 0.1s;
   max-height: 90dvh;
   overflow-y: auto;
@@ -143,7 +143,7 @@
   width: 24px;
   height: 24px;
   border-radius: 6px;
-  animation: bounceIn 0.3s ease both;
+  animation: global(bounceIn) 0.3s ease both;
 }
 
 .gridCell:nth-child(1) { animation-delay: 0.05s; }
