@@ -78,7 +78,7 @@
 
 /* Feedback states */
 .correct {
-  animation: global(revealCorrect) 0.4s ease both;
+  animation: global(revealCorrect) 0.45s var(--ease-spring) both;
   cursor: default;
 }
 
