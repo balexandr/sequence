@@ -18,6 +18,7 @@ import { IconCheckmark, IconShare, IconClipboard, IconLeaderboard } from './comp
 import { recordHistory } from './lib/history';
 import { shouldRecordResult } from './utils/game';
 import Presence from './components/Presence';
+import { haptic } from './utils/haptics';
 
 // Win sheet waits so the board's solve celebration plays first.
 const WIN_SHEET_DELAY = 900;
@@ -107,6 +108,7 @@ export default function App() {
     recordGame(dateKey, won, attemptNumber, attempts);
     recordTodayShare('sequence', dateKey, generateShareText());
     recordHistory('sequence', gameStatus, won ? pending.scoreDisplay : 'Out of guesses');
+    haptic(won ? 'success' : 'error');
     if (!won) return;
 
     // Auto-opens the leaderboard (initials prompt included) a beat after
