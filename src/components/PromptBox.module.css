@@ -1,25 +1,10 @@
 .promptBox {
-  position: relative;
-  padding: 16px 18px 14px 20px;
-  margin: 8px 0 4px;
-  background: rgba(255, 107, 74, 0.05);
-  border: 1px solid rgba(255, 107, 74, 0.15);
-  border-radius: var(--radius-lg);
-  overflow: hidden;
-}
-
-/* Bold orange left-stripe accent */
-.promptBox::before {
-  content: '';
-  position: absolute;
-  left: 0; top: 0; bottom: 0;
-  width: 3px;
-  background: linear-gradient(180deg, var(--accent) 0%, rgba(255, 107, 74, 0.3) 100%);
-  border-radius: 0 2px 2px 0;
+  padding: 10px 2px 6px;
+  margin: 4px 0;
 }
 
 .prompt {
-  font-size: 1.05rem;
+  font-size: 1.2rem;
   font-weight: 700;
   line-height: 1.5;
   color: var(--text);
@@ -30,11 +15,7 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  margin-top: 10px;
-  padding: 4px 12px 4px 10px;
-  background: rgba(255, 107, 74, 0.08);
-  border: 1px solid rgba(255, 107, 74, 0.2);
-  border-radius: 100px;
+  margin-top: 6px;
 }
 
 .hintArrow {
@@ -43,9 +24,7 @@
 }
 
 .hint {
-  font-size: 0.78rem;
+  font-size: 0.85rem;
   font-weight: 600;
   color: var(--accent);
-  letter-spacing: 0.01em;
-  opacity: 0.85;
 }

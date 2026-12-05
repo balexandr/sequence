@@ -51,21 +51,6 @@ export default function WinScreen({ gameStatus, attempts, answer, lastGuess, gen
     <div className={`${styles.overlay} ${showContent ? styles.visible : ''}`}>
       <div className={styles.modal}>
         <button className={styles.closeBtn} onClick={onDismiss} aria-label="Close"><IconClose /></button>
-        {won && <div className={styles.starsContainer} aria-hidden="true">
-          {Array.from({ length: 20 }).map((_, i) => (
-            <span
-              key={i}
-              className={styles.star}
-              style={{
-                left: `${Math.random() * 100}%`,
-                top: `${Math.random() * 100}%`,
-                animationDelay: `${Math.random() * 2}s`,
-                animationDuration: `${1.5 + Math.random() * 2}s`,
-                '--size': `${3 + Math.random() * 5}px`,
-              }}
-            />
-          ))}
-        </div>}
 
         <div className={styles.resultHeader}>
           <span className={styles.emoji}>{won ? <IconTarget size={44} /> : <IconClipboard size={44} />}</span>
