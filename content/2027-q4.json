@@ -1,0 +1,2946 @@
+[
+ {
+  "date": "2027-10-01",
+  "prompt": "Order these horror films by release year, oldest to newest",
+  "hint": "oldest → newest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Nosferatu",
+    "value": 1922
+   },
+   {
+    "label": "Psycho",
+    "value": 1960
+   },
+   {
+    "label": "The Exorcist",
+    "value": 1973
+   },
+   {
+    "label": "Halloween",
+    "value": 1978
+   },
+   {
+    "label": "Scream",
+    "value": 1996
+   },
+   {
+    "label": "Get Out",
+    "value": 2017
+   }
+  ]
+ },
+ {
+  "date": "2027-10-02",
+  "prompt": "Order these comic strips by debut year, oldest to newest",
+  "hint": "oldest → newest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Blondie",
+    "value": 1930
+   },
+   {
+    "label": "Peanuts",
+    "value": 1950
+   },
+   {
+    "label": "Doonesbury",
+    "value": 1970
+   },
+   {
+    "label": "Garfield",
+    "value": 1978
+   },
+   {
+    "label": "Calvin and Hobbes",
+    "value": 1985
+   },
+   {
+    "label": "Pearls Before Swine",
+    "value": 2001
+   }
+  ]
+ },
+ {
+  "date": "2027-10-03",
+  "prompt": "Order these sports leagues by founding year, oldest to newest",
+  "hint": "oldest → newest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "National League (baseball)",
+    "value": 1876
+   },
+   {
+    "label": "NHL",
+    "value": 1917
+   },
+   {
+    "label": "NFL",
+    "value": 1920
+   },
+   {
+    "label": "NBA",
+    "value": 1946
+   },
+   {
+    "label": "MLS",
+    "value": 1993
+   },
+   {
+    "label": "WNBA",
+    "value": 1996
+   }
+  ]
+ },
+ {
+  "date": "2027-10-04",
+  "prompt": "Order these space telescopes by launch year, oldest to newest",
+  "hint": "oldest → newest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Hubble",
+    "value": 1990
+   },
+   {
+    "label": "Chandra",
+    "value": 1999
+   },
+   {
+    "label": "Spitzer",
+    "value": 2003
+   },
+   {
+    "label": "Kepler",
+    "value": 2009
+   },
+   {
+    "label": "TESS",
+    "value": 2018
+   },
+   {
+    "label": "James Webb",
+    "value": 2021
+   }
+  ]
+ },
+ {
+  "date": "2027-10-05",
+  "prompt": "Order these temperatures (°F), coldest to hottest",
+  "hint": "coldest → hottest",
+  "unit": "measure",
+  "items": [
+   {
+    "label": "Inside a fridge",
+    "value": 37
+   },
+   {
+    "label": "Room temperature",
+    "value": 70
+   },
+   {
+    "label": "Human body",
+    "value": 98.6
+   },
+   {
+    "label": "Simmering water",
+    "value": 185
+   },
+   {
+    "label": "Boiling water",
+    "value": 212
+   },
+   {
+    "label": "Wood-fired pizza oven",
+    "value": 800
+   }
+  ]
+ },
+ {
+  "date": "2027-10-06",
+  "prompt": "Order these composers by birth year, oldest to youngest",
+  "hint": "oldest → youngest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Johann Sebastian Bach",
+    "value": 1685
+   },
+   {
+    "label": "Wolfgang Amadeus Mozart",
+    "value": 1756
+   },
+   {
+    "label": "Ludwig van Beethoven",
+    "value": 1770
+   },
+   {
+    "label": "Frédéric Chopin",
+    "value": 1810
+   },
+   {
+    "label": "Pyotr Tchaikovsky",
+    "value": 1840
+   },
+   {
+    "label": "George Gershwin",
+    "value": 1898
+   }
+  ]
+ },
+ {
+  "date": "2027-10-07",
+  "prompt": "Order these tunnels by length, shortest to longest",
+  "hint": "shortest → longest",
+  "unit": "measure",
+  "items": [
+   {
+    "label": "Holland Tunnel",
+    "value": 2.6
+   },
+   {
+    "label": "Mont Blanc Tunnel",
+    "value": 11.6
+   },
+   {
+    "label": "Gotthard Road Tunnel",
+    "value": 16.9
+   },
+   {
+    "label": "Lærdal Tunnel",
+    "value": 24.5
+   },
+   {
+    "label": "Channel Tunnel",
+    "value": 50.5
+   },
+   {
+    "label": "Gotthard Base Tunnel",
+    "value": 57.1
+   }
+  ]
+ },
+ {
+  "date": "2027-10-08",
+  "prompt": "Order these brand mascots by debut year, oldest to newest",
+  "hint": "oldest → newest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Mr. Peanut",
+    "value": 1916
+   },
+   {
+    "label": "Jolly Green Giant",
+    "value": 1928
+   },
+   {
+    "label": "Snap, Crackle and Pop",
+    "value": 1933
+   },
+   {
+    "label": "Tony the Tiger",
+    "value": 1952
+   },
+   {
+    "label": "Ronald McDonald",
+    "value": 1963
+   },
+   {
+    "label": "Pillsbury Doughboy",
+    "value": 1965
+   }
+  ]
+ },
+ {
+  "date": "2027-10-09",
+  "prompt": "Order these London landmarks by year completed, oldest to newest",
+  "hint": "oldest → newest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Tower of London",
+    "value": 1100
+   },
+   {
+    "label": "Westminster Abbey",
+    "value": 1269
+   },
+   {
+    "label": "St Paul's Cathedral",
+    "value": 1710
+   },
+   {
+    "label": "Big Ben",
+    "value": 1859
+   },
+   {
+    "label": "London Eye",
+    "value": 2000
+   },
+   {
+    "label": "The Shard",
+    "value": 2012
+   }
+  ]
+ },
+ {
+  "date": "2027-10-10",
+  "prompt": "Order these chocolate makers by founding year, oldest to newest",
+  "hint": "oldest → newest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Cadbury",
+    "value": 1824
+   },
+   {
+    "label": "Lindt",
+    "value": 1845
+   },
+   {
+    "label": "Ghirardelli",
+    "value": 1852
+   },
+   {
+    "label": "Hershey",
+    "value": 1894
+   },
+   {
+    "label": "Mars",
+    "value": 1911
+   },
+   {
+    "label": "Ferrero",
+    "value": 1946
+   }
+  ]
+ },
+ {
+  "date": "2027-10-11",
+  "prompt": "Order these Ivy League schools by founding year, oldest to newest",
+  "hint": "oldest → newest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Harvard",
+    "value": 1636
+   },
+   {
+    "label": "Yale",
+    "value": 1701
+   },
+   {
+    "label": "Penn",
+    "value": 1740
+   },
+   {
+    "label": "Princeton",
+    "value": 1746
+   },
+   {
+    "label": "Columbia",
+    "value": 1754
+   },
+   {
+    "label": "Brown",
+    "value": 1764
+   }
+  ]
+ },
+ {
+  "date": "2027-10-12",
+  "prompt": "Order these explorers by the year of their famous voyage, earliest to latest",
+  "hint": "earliest → latest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Leif Erikson",
+    "value": 1000
+   },
+   {
+    "label": "Marco Polo",
+    "value": 1271
+   },
+   {
+    "label": "Christopher Columbus",
+    "value": 1492
+   },
+   {
+    "label": "Vasco da Gama",
+    "value": 1497
+   },
+   {
+    "label": "Ferdinand Magellan",
+    "value": 1519
+   },
+   {
+    "label": "James Cook",
+    "value": 1768
+   }
+  ]
+ },
+ {
+  "date": "2027-10-13",
+  "prompt": "Order these sports balls and objects by weight, lightest to heaviest",
+  "hint": "lightest → heaviest",
+  "unit": "measure",
+  "items": [
+   {
+    "label": "Ping-pong ball",
+    "value": 2.7
+   },
+   {
+    "label": "Shuttlecock",
+    "value": 5
+   },
+   {
+    "label": "Golf ball",
+    "value": 45.9
+   },
+   {
+    "label": "Baseball",
+    "value": 145
+   },
+   {
+    "label": "Soccer ball",
+    "value": 430
+   },
+   {
+    "label": "Men's shot put",
+    "value": 7260
+   }
+  ]
+ },
+ {
+  "date": "2027-10-14",
+  "prompt": "Order these artists by birth year, oldest to youngest",
+  "hint": "oldest → youngest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Leonardo da Vinci",
+    "value": 1452
+   },
+   {
+    "label": "Rembrandt",
+    "value": 1606
+   },
+   {
+    "label": "Claude Monet",
+    "value": 1840
+   },
+   {
+    "label": "Vincent van Gogh",
+    "value": 1853
+   },
+   {
+    "label": "Pablo Picasso",
+    "value": 1881
+   },
+   {
+    "label": "Andy Warhol",
+    "value": 1928
+   }
+  ]
+ },
+ {
+  "date": "2027-10-15",
+  "prompt": "Order these winds on the Beaufort scale, calmest to strongest",
+  "hint": "calmest → strongest",
+  "unit": "exact",
+  "items": [
+   {
+    "label": "Calm",
+    "value": 0
+   },
+   {
+    "label": "Light breeze",
+    "value": 2
+   },
+   {
+    "label": "Fresh breeze",
+    "value": 5
+   },
+   {
+    "label": "Gale",
+    "value": 8
+   },
+   {
+    "label": "Storm",
+    "value": 10
+   },
+   {
+    "label": "Hurricane force",
+    "value": 12
+   }
+  ]
+ },
+ {
+  "date": "2027-10-16",
+  "prompt": "Order these reference works by first publication, earliest to latest",
+  "hint": "earliest → latest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Johnson's Dictionary",
+    "value": 1755
+   },
+   {
+    "label": "Encyclopaedia Britannica",
+    "value": 1768
+   },
+   {
+    "label": "Webster's Dictionary",
+    "value": 1828
+   },
+   {
+    "label": "Roget's Thesaurus",
+    "value": 1852
+   },
+   {
+    "label": "Oxford English Dictionary",
+    "value": 1884
+   },
+   {
+    "label": "Wikipedia",
+    "value": 2001
+   }
+  ]
+ },
+ {
+  "date": "2027-10-17",
+  "prompt": "Order these restaurant chains by founding year, oldest to newest",
+  "hint": "oldest → newest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "White Castle",
+    "value": 1921
+   },
+   {
+    "label": "McDonald's",
+    "value": 1940
+   },
+   {
+    "label": "KFC",
+    "value": 1952
+   },
+   {
+    "label": "Taco Bell",
+    "value": 1962
+   },
+   {
+    "label": "Subway",
+    "value": 1965
+   },
+   {
+    "label": "Chipotle",
+    "value": 1993
+   }
+  ]
+ },
+ {
+  "date": "2027-10-18",
+  "prompt": "Order these 3D shapes by number of faces, fewest to most",
+  "hint": "fewest → most",
+  "unit": "exact",
+  "items": [
+   {
+    "label": "Tetrahedron",
+    "value": 4
+   },
+   {
+    "label": "Triangular prism",
+    "value": 5
+   },
+   {
+    "label": "Cube",
+    "value": 6
+   },
+   {
+    "label": "Octahedron",
+    "value": 8
+   },
+   {
+    "label": "Dodecahedron",
+    "value": 12
+   },
+   {
+    "label": "Icosahedron",
+    "value": 20
+   }
+  ]
+ },
+ {
+  "date": "2027-10-19",
+  "prompt": "Order these Halloween candies by year introduced, oldest to newest",
+  "hint": "oldest → newest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Tootsie Roll",
+    "value": 1896
+   },
+   {
+    "label": "Butterfinger",
+    "value": 1923
+   },
+   {
+    "label": "Milk Duds",
+    "value": 1926
+   },
+   {
+    "label": "Junior Mints",
+    "value": 1949
+   },
+   {
+    "label": "Starburst",
+    "value": 1960
+   },
+   {
+    "label": "Skittles",
+    "value": 1974
+   }
+  ]
+ },
+ {
+  "date": "2027-10-20",
+  "prompt": "Order these operas by premiere year, oldest to newest",
+  "hint": "oldest → newest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "The Marriage of Figaro",
+    "value": 1786
+   },
+   {
+    "label": "The Barber of Seville",
+    "value": 1816
+   },
+   {
+    "label": "La Traviata",
+    "value": 1853
+   },
+   {
+    "label": "Carmen",
+    "value": 1875
+   },
+   {
+    "label": "La Bohème",
+    "value": 1896
+   },
+   {
+    "label": "Madama Butterfly",
+    "value": 1904
+   }
+  ]
+ },
+ {
+  "date": "2027-10-21",
+  "prompt": "Order these record labels by founding year, oldest to newest",
+  "hint": "oldest → newest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Columbia Records",
+    "value": 1889
+   },
+   {
+    "label": "Victor Records",
+    "value": 1901
+   },
+   {
+    "label": "Decca",
+    "value": 1929
+   },
+   {
+    "label": "Capitol",
+    "value": 1942
+   },
+   {
+    "label": "Motown",
+    "value": 1959
+   },
+   {
+    "label": "Def Jam",
+    "value": 1984
+   }
+  ]
+ },
+ {
+  "date": "2027-10-22",
+  "prompt": "Order these primates by typical adult weight, lightest to heaviest",
+  "hint": "lightest → heaviest",
+  "unit": "measure",
+  "items": [
+   {
+    "label": "Pygmy marmoset",
+    "value": 0.12
+   },
+   {
+    "label": "Capuchin monkey",
+    "value": 3
+   },
+   {
+    "label": "Baboon",
+    "value": 25
+   },
+   {
+    "label": "Chimpanzee",
+    "value": 50
+   },
+   {
+    "label": "Human",
+    "value": 70
+   },
+   {
+    "label": "Gorilla",
+    "value": 160
+   }
+  ]
+ },
+ {
+  "date": "2027-10-23",
+  "prompt": "Order these fairy tales and stories by first publication, earliest to latest",
+  "hint": "earliest → latest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Cinderella (Perrault)",
+    "value": 1697
+   },
+   {
+    "label": "Beauty and the Beast",
+    "value": 1740
+   },
+   {
+    "label": "Hansel and Gretel",
+    "value": 1812
+   },
+   {
+    "label": "The Little Mermaid",
+    "value": 1837
+   },
+   {
+    "label": "Pinocchio",
+    "value": 1883
+   },
+   {
+    "label": "Peter Pan",
+    "value": 1904
+   }
+  ]
+ },
+ {
+  "date": "2027-10-24",
+  "prompt": "Order these international organizations by founding year, oldest to newest",
+  "hint": "oldest → newest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Red Cross",
+    "value": 1863
+   },
+   {
+    "label": "League of Nations",
+    "value": 1920
+   },
+   {
+    "label": "United Nations",
+    "value": 1945
+   },
+   {
+    "label": "NATO",
+    "value": 1949
+   },
+   {
+    "label": "European Union",
+    "value": 1993
+   },
+   {
+    "label": "World Trade Organization",
+    "value": 1995
+   }
+  ]
+ },
+ {
+  "date": "2027-10-25",
+  "prompt": "Order these vegetables by typical weight, lightest to heaviest",
+  "hint": "lightest → heaviest",
+  "unit": "measure",
+  "items": [
+   {
+    "label": "Pea",
+    "value": 0.2
+   },
+   {
+    "label": "Brussels sprout",
+    "value": 12
+   },
+   {
+    "label": "Carrot",
+    "value": 60
+   },
+   {
+    "label": "Potato",
+    "value": 170
+   },
+   {
+    "label": "Cabbage",
+    "value": 900
+   },
+   {
+    "label": "Pumpkin",
+    "value": 5000
+   }
+  ]
+ },
+ {
+  "date": "2027-10-26",
+  "prompt": "Order these US states by area, smallest to largest",
+  "hint": "smallest → largest",
+  "unit": "measure",
+  "items": [
+   {
+    "label": "Rhode Island",
+    "value": 4001
+   },
+   {
+    "label": "Connecticut",
+    "value": 14357
+   },
+   {
+    "label": "West Virginia",
+    "value": 62756
+   },
+   {
+    "label": "Florida",
+    "value": 170312
+   },
+   {
+    "label": "Texas",
+    "value": 695662
+   },
+   {
+    "label": "Alaska",
+    "value": 1723337
+   }
+  ]
+ },
+ {
+  "date": "2027-10-27",
+  "prompt": "Order these magazines by founding year, oldest to newest",
+  "hint": "oldest → newest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "The Atlantic",
+    "value": 1857
+   },
+   {
+    "label": "National Geographic",
+    "value": 1888
+   },
+   {
+    "label": "Vogue",
+    "value": 1892
+   },
+   {
+    "label": "TIME",
+    "value": 1923
+   },
+   {
+    "label": "The New Yorker",
+    "value": 1925
+   },
+   {
+    "label": "Rolling Stone",
+    "value": 1967
+   }
+  ]
+ },
+ {
+  "date": "2027-10-28",
+  "prompt": "Order these statues by year completed, oldest to newest",
+  "hint": "oldest → newest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Venus de Milo",
+    "value": -130
+   },
+   {
+    "label": "Michelangelo's David",
+    "value": 1504
+   },
+   {
+    "label": "Statue of Liberty",
+    "value": 1886
+   },
+   {
+    "label": "The Little Mermaid statue",
+    "value": 1913
+   },
+   {
+    "label": "Christ the Redeemer",
+    "value": 1931
+   },
+   {
+    "label": "Statue of Unity",
+    "value": 2018
+   }
+  ]
+ },
+ {
+  "date": "2027-10-29",
+  "prompt": "Order these internet milestones chronologically, earliest to latest",
+  "hint": "earliest → latest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "First email",
+    "value": 1971
+   },
+   {
+    "label": "World Wide Web",
+    "value": 1991
+   },
+   {
+    "label": "Google",
+    "value": 1998
+   },
+   {
+    "label": "Wikipedia",
+    "value": 2001
+   },
+   {
+    "label": "YouTube",
+    "value": 2005
+   },
+   {
+    "label": "iPhone",
+    "value": 2007
+   }
+  ]
+ },
+ {
+  "date": "2027-10-30",
+  "prompt": "Order these monsters by first appearance, earliest to latest",
+  "hint": "earliest → latest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Frankenstein's monster",
+    "value": 1818
+   },
+   {
+    "label": "Count Dracula",
+    "value": 1897
+   },
+   {
+    "label": "The Mummy",
+    "value": 1932
+   },
+   {
+    "label": "The Wolf Man",
+    "value": 1941
+   },
+   {
+    "label": "Creature from the Black Lagoon",
+    "value": 1954
+   },
+   {
+    "label": "Pennywise",
+    "value": 1986
+   }
+  ]
+ },
+ {
+  "date": "2027-10-31",
+  "prompt": "Order these Halloween favorites by release year, oldest to newest",
+  "hint": "oldest → newest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "It's the Great Pumpkin",
+    "value": 1966
+   },
+   {
+    "label": "Ghostbusters",
+    "value": 1984
+   },
+   {
+    "label": "Beetlejuice",
+    "value": 1988
+   },
+   {
+    "label": "Hocus Pocus",
+    "value": 1993
+   },
+   {
+    "label": "Casper",
+    "value": 1995
+   },
+   {
+    "label": "Coraline",
+    "value": 2009
+   }
+  ]
+ },
+ {
+  "date": "2027-11-01",
+  "prompt": "Order these bridges by total length, shortest to longest",
+  "hint": "shortest → longest",
+  "unit": "measure",
+  "items": [
+   {
+    "label": "Tower Bridge",
+    "value": 244
+   },
+   {
+    "label": "Sydney Harbour Bridge",
+    "value": 1149
+   },
+   {
+    "label": "Brooklyn Bridge",
+    "value": 1834
+   },
+   {
+    "label": "Golden Gate Bridge",
+    "value": 2737
+   },
+   {
+    "label": "Akashi Kaikyō Bridge",
+    "value": 3911
+   },
+   {
+    "label": "Lake Pontchartrain Causeway",
+    "value": 38350
+   }
+  ]
+ },
+ {
+  "date": "2027-11-02",
+  "prompt": "Order these people by the US bill they appear on, lowest to highest value",
+  "hint": "lowest → highest",
+  "unit": "exact",
+  "items": [
+   {
+    "label": "George Washington",
+    "value": 1
+   },
+   {
+    "label": "Abraham Lincoln",
+    "value": 5
+   },
+   {
+    "label": "Alexander Hamilton",
+    "value": 10
+   },
+   {
+    "label": "Andrew Jackson",
+    "value": 20
+   },
+   {
+    "label": "Ulysses S. Grant",
+    "value": 50
+   },
+   {
+    "label": "Benjamin Franklin",
+    "value": 100
+   }
+  ]
+ },
+ {
+  "date": "2027-11-03",
+  "prompt": "Order these animals by first trip to space, earliest to latest",
+  "hint": "earliest → latest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Fruit flies",
+    "value": 1947
+   },
+   {
+    "label": "Albert II (monkey)",
+    "value": 1949
+   },
+   {
+    "label": "Laika (dog)",
+    "value": 1957
+   },
+   {
+    "label": "Ham (chimpanzee)",
+    "value": 1961
+   },
+   {
+    "label": "Félicette (cat)",
+    "value": 1963
+   },
+   {
+    "label": "Tardigrades",
+    "value": 2007
+   }
+  ]
+ },
+ {
+  "date": "2027-11-04",
+  "prompt": "Order these US voting milestones chronologically, earliest to latest",
+  "hint": "earliest → latest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "First presidential election",
+    "value": 1788
+   },
+   {
+    "label": "15th Amendment",
+    "value": 1870
+   },
+   {
+    "label": "19th Amendment",
+    "value": 1920
+   },
+   {
+    "label": "Indian Citizenship Act",
+    "value": 1924
+   },
+   {
+    "label": "Voting Rights Act",
+    "value": 1965
+   },
+   {
+    "label": "26th Amendment",
+    "value": 1971
+   }
+  ]
+ },
+ {
+  "date": "2027-11-05",
+  "prompt": "Order these sports trophies and events by first year, earliest to latest",
+  "hint": "earliest → latest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Wimbledon",
+    "value": 1877
+   },
+   {
+    "label": "Stanley Cup",
+    "value": 1893
+   },
+   {
+    "label": "Davis Cup",
+    "value": 1900
+   },
+   {
+    "label": "Ryder Cup",
+    "value": 1927
+   },
+   {
+    "label": "FIFA World Cup",
+    "value": 1930
+   },
+   {
+    "label": "Super Bowl",
+    "value": 1967
+   }
+  ]
+ },
+ {
+  "date": "2027-11-06",
+  "prompt": "Order these noble gases by atomic number, lowest to highest",
+  "hint": "lowest → highest",
+  "unit": "exact",
+  "items": [
+   {
+    "label": "Helium",
+    "value": 2
+   },
+   {
+    "label": "Neon",
+    "value": 10
+   },
+   {
+    "label": "Argon",
+    "value": 18
+   },
+   {
+    "label": "Krypton",
+    "value": 36
+   },
+   {
+    "label": "Xenon",
+    "value": 54
+   },
+   {
+    "label": "Radon",
+    "value": 86
+   }
+  ]
+ },
+ {
+  "date": "2027-11-07",
+  "prompt": "Order these women's firsts chronologically, earliest to latest",
+  "hint": "earliest → latest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Curie's first Nobel Prize",
+    "value": 1903
+   },
+   {
+    "label": "Earhart's solo Atlantic flight",
+    "value": 1932
+   },
+   {
+    "label": "First woman in space",
+    "value": 1963
+   },
+   {
+    "label": "First woman on Supreme Court",
+    "value": 1981
+   },
+   {
+    "label": "First US woman in space",
+    "value": 1983
+   },
+   {
+    "label": "First woman US vice president",
+    "value": 2021
+   }
+  ]
+ },
+ {
+  "date": "2027-11-08",
+  "prompt": "Order these medical breakthroughs chronologically, earliest to latest",
+  "hint": "earliest → latest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Stethoscope",
+    "value": 1816
+   },
+   {
+    "label": "X-ray imaging",
+    "value": 1895
+   },
+   {
+    "label": "Insulin treatment",
+    "value": 1922
+   },
+   {
+    "label": "Penicillin",
+    "value": 1928
+   },
+   {
+    "label": "MRI scan of a person",
+    "value": 1977
+   },
+   {
+    "label": "CRISPR gene editing",
+    "value": 2012
+   }
+  ]
+ },
+ {
+  "date": "2027-11-09",
+  "prompt": "Order these Cold War events chronologically, earliest to latest",
+  "hint": "earliest → latest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Berlin Airlift",
+    "value": 1948
+   },
+   {
+    "label": "Korean War begins",
+    "value": 1950
+   },
+   {
+    "label": "Sputnik launch",
+    "value": 1957
+   },
+   {
+    "label": "Berlin Wall built",
+    "value": 1961
+   },
+   {
+    "label": "Berlin Wall falls",
+    "value": 1989
+   },
+   {
+    "label": "Soviet Union dissolves",
+    "value": 1991
+   }
+  ]
+ },
+ {
+  "date": "2027-11-10",
+  "prompt": "Order these children's TV shows by premiere year, oldest to newest",
+  "hint": "oldest → newest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Howdy Doody",
+    "value": 1947
+   },
+   {
+    "label": "Captain Kangaroo",
+    "value": 1955
+   },
+   {
+    "label": "Sesame Street",
+    "value": 1969
+   },
+   {
+    "label": "Barney & Friends",
+    "value": 1992
+   },
+   {
+    "label": "Blue's Clues",
+    "value": 1996
+   },
+   {
+    "label": "Dora the Explorer",
+    "value": 2000
+   }
+  ]
+ },
+ {
+  "date": "2027-11-11",
+  "prompt": "Order these wars by the year they began, earliest to latest",
+  "hint": "earliest → latest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "American Revolution",
+    "value": 1775
+   },
+   {
+    "label": "War of 1812",
+    "value": 1812
+   },
+   {
+    "label": "US Civil War",
+    "value": 1861
+   },
+   {
+    "label": "World War I",
+    "value": 1914
+   },
+   {
+    "label": "World War II",
+    "value": 1939
+   },
+   {
+    "label": "Korean War",
+    "value": 1950
+   }
+  ]
+ },
+ {
+  "date": "2027-11-12",
+  "prompt": "Order these units of area, smallest to largest",
+  "hint": "smallest → largest",
+  "unit": "measure",
+  "items": [
+   {
+    "label": "Square inch",
+    "value": 0.000645
+   },
+   {
+    "label": "Square foot",
+    "value": 0.0929
+   },
+   {
+    "label": "Square yard",
+    "value": 0.836
+   },
+   {
+    "label": "Square meter",
+    "value": 1
+   },
+   {
+    "label": "Acre",
+    "value": 4047
+   },
+   {
+    "label": "Square mile",
+    "value": 2589988
+   }
+  ]
+ },
+ {
+  "date": "2027-11-13",
+  "prompt": "Order these cities by elevation, lowest to highest",
+  "hint": "lowest → highest",
+  "unit": "measure",
+  "items": [
+   {
+    "label": "New York City",
+    "value": 10
+   },
+   {
+    "label": "Paris",
+    "value": 35
+   },
+   {
+    "label": "Madrid",
+    "value": 667
+   },
+   {
+    "label": "Denver",
+    "value": 1609
+   },
+   {
+    "label": "Mexico City",
+    "value": 2240
+   },
+   {
+    "label": "La Paz",
+    "value": 3640
+   }
+  ]
+ },
+ {
+  "date": "2027-11-14",
+  "prompt": "Order these rabbits by first appearance, earliest to latest",
+  "hint": "earliest → latest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "The White Rabbit",
+    "value": 1865
+   },
+   {
+    "label": "Br'er Rabbit",
+    "value": 1880
+   },
+   {
+    "label": "Peter Rabbit",
+    "value": 1902
+   },
+   {
+    "label": "Bugs Bunny",
+    "value": 1940
+   },
+   {
+    "label": "Thumper",
+    "value": 1942
+   },
+   {
+    "label": "Roger Rabbit",
+    "value": 1981
+   }
+  ]
+ },
+ {
+  "date": "2027-11-15",
+  "prompt": "Order these birds' eggs by weight, lightest to heaviest",
+  "hint": "lightest → heaviest",
+  "unit": "measure",
+  "items": [
+   {
+    "label": "Hummingbird",
+    "value": 0.5
+   },
+   {
+    "label": "Robin",
+    "value": 3
+   },
+   {
+    "label": "Chicken",
+    "value": 57
+   },
+   {
+    "label": "Goose",
+    "value": 170
+   },
+   {
+    "label": "Emu",
+    "value": 600
+   },
+   {
+    "label": "Ostrich",
+    "value": 1400
+   }
+  ]
+ },
+ {
+  "date": "2027-11-16",
+  "prompt": "Order these hotel and lodging brands by founding year, oldest to newest",
+  "hint": "oldest → newest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "The Ritz Paris",
+    "value": 1898
+   },
+   {
+    "label": "Hilton",
+    "value": 1919
+   },
+   {
+    "label": "Holiday Inn",
+    "value": 1952
+   },
+   {
+    "label": "Marriott hotels",
+    "value": 1957
+   },
+   {
+    "label": "Four Seasons",
+    "value": 1961
+   },
+   {
+    "label": "Airbnb",
+    "value": 2008
+   }
+  ]
+ },
+ {
+  "date": "2027-11-17",
+  "prompt": "Order these fish by typical adult weight, lightest to heaviest",
+  "hint": "lightest → heaviest",
+  "unit": "measure",
+  "items": [
+   {
+    "label": "Goldfish",
+    "value": 0.1
+   },
+   {
+    "label": "Trout",
+    "value": 2
+   },
+   {
+    "label": "Atlantic salmon",
+    "value": 5
+   },
+   {
+    "label": "Bluefin tuna",
+    "value": 250
+   },
+   {
+    "label": "Great white shark",
+    "value": 1100
+   },
+   {
+    "label": "Whale shark",
+    "value": 19000
+   }
+  ]
+ },
+ {
+  "date": "2027-11-18",
+  "prompt": "Order these Disney characters by debut year, earliest to latest",
+  "hint": "earliest → latest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Mickey Mouse",
+    "value": 1928
+   },
+   {
+    "label": "Goofy",
+    "value": 1932
+   },
+   {
+    "label": "Donald Duck",
+    "value": 1934
+   },
+   {
+    "label": "Disney's Winnie the Pooh",
+    "value": 1966
+   },
+   {
+    "label": "Stitch",
+    "value": 2002
+   },
+   {
+    "label": "Elsa",
+    "value": 2013
+   }
+  ]
+ },
+ {
+  "date": "2027-11-19",
+  "prompt": "Order these kitchen appliances by year invented, oldest to newest",
+  "hint": "oldest → newest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Dishwasher",
+    "value": 1886
+   },
+   {
+    "label": "Home electric fridge",
+    "value": 1913
+   },
+   {
+    "label": "Pop-up toaster",
+    "value": 1919
+   },
+   {
+    "label": "Blender",
+    "value": 1922
+   },
+   {
+    "label": "Microwave oven",
+    "value": 1947
+   },
+   {
+    "label": "Air fryer",
+    "value": 2010
+   }
+  ]
+ },
+ {
+  "date": "2027-11-20",
+  "prompt": "Order these card games by year created, oldest to newest",
+  "hint": "oldest → newest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Rook",
+    "value": 1906
+   },
+   {
+    "label": "Contract bridge",
+    "value": 1925
+   },
+   {
+    "label": "Uno",
+    "value": 1971
+   },
+   {
+    "label": "Magic: The Gathering",
+    "value": 1993
+   },
+   {
+    "label": "Pokémon card game",
+    "value": 1996
+   },
+   {
+    "label": "Exploding Kittens",
+    "value": 2015
+   }
+  ]
+ },
+ {
+  "date": "2027-11-21",
+  "prompt": "Order these parades by first year held, earliest to latest",
+  "hint": "earliest → latest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "NYC St. Patrick's Day Parade",
+    "value": 1762
+   },
+   {
+    "label": "New Orleans Mardi Gras",
+    "value": 1857
+   },
+   {
+    "label": "Rose Parade",
+    "value": 1890
+   },
+   {
+    "label": "Macy's Thanksgiving Parade",
+    "value": 1924
+   },
+   {
+    "label": "Notting Hill Carnival",
+    "value": 1966
+   },
+   {
+    "label": "NYC Pride March",
+    "value": 1970
+   }
+  ]
+ },
+ {
+  "date": "2027-11-22",
+  "prompt": "Order these birds by typical adult weight, lightest to heaviest",
+  "hint": "lightest → heaviest",
+  "unit": "measure",
+  "items": [
+   {
+    "label": "House sparrow",
+    "value": 30
+   },
+   {
+    "label": "Pigeon",
+    "value": 350
+   },
+   {
+    "label": "Mallard duck",
+    "value": 1100
+   },
+   {
+    "label": "Wild turkey",
+    "value": 7500
+   },
+   {
+    "label": "Emu",
+    "value": 40000
+   },
+   {
+    "label": "Ostrich",
+    "value": 100000
+   }
+  ]
+ },
+ {
+  "date": "2027-11-23",
+  "prompt": "Order these American colonies by founding year, oldest to newest",
+  "hint": "oldest → newest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Jamestown",
+    "value": 1607
+   },
+   {
+    "label": "Plymouth",
+    "value": 1620
+   },
+   {
+    "label": "Massachusetts Bay",
+    "value": 1630
+   },
+   {
+    "label": "Maryland",
+    "value": 1634
+   },
+   {
+    "label": "Pennsylvania",
+    "value": 1681
+   },
+   {
+    "label": "Georgia",
+    "value": 1732
+   }
+  ]
+ },
+ {
+  "date": "2027-11-24",
+  "prompt": "Order these food inventions by year, oldest to newest",
+  "hint": "oldest → newest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Canned food",
+    "value": 1810
+   },
+   {
+    "label": "Heinz ketchup",
+    "value": 1876
+   },
+   {
+    "label": "Corn Flakes",
+    "value": 1894
+   },
+   {
+    "label": "Sliced bread",
+    "value": 1928
+   },
+   {
+    "label": "Instant noodles",
+    "value": 1958
+   },
+   {
+    "label": "Microwave popcorn",
+    "value": 1981
+   }
+  ]
+ },
+ {
+  "date": "2027-11-25",
+  "prompt": "Order these Thanksgiving foods by typical weight, lightest to heaviest",
+  "hint": "lightest → heaviest",
+  "unit": "measure",
+  "items": [
+   {
+    "label": "Cranberry",
+    "value": 1
+   },
+   {
+    "label": "Dinner roll",
+    "value": 40
+   },
+   {
+    "label": "Stick of butter",
+    "value": 113
+   },
+   {
+    "label": "Sweet potato",
+    "value": 200
+   },
+   {
+    "label": "Pumpkin pie",
+    "value": 1000
+   },
+   {
+    "label": "Whole turkey",
+    "value": 7000
+   }
+  ]
+ },
+ {
+  "date": "2027-11-26",
+  "prompt": "Order these retailers by founding year, oldest to newest",
+  "hint": "oldest → newest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Macy's",
+    "value": 1858
+   },
+   {
+    "label": "Sears",
+    "value": 1886
+   },
+   {
+    "label": "JCPenney",
+    "value": 1902
+   },
+   {
+    "label": "Walmart",
+    "value": 1962
+   },
+   {
+    "label": "Costco",
+    "value": 1983
+   },
+   {
+    "label": "Amazon",
+    "value": 1994
+   }
+  ]
+ },
+ {
+  "date": "2027-11-27",
+  "prompt": "Order these by playing time in minutes, shortest to longest",
+  "hint": "shortest → longest",
+  "unit": "exact",
+  "items": [
+   {
+    "label": "Boxing round",
+    "value": 3
+   },
+   {
+    "label": "Hockey period",
+    "value": 20
+   },
+   {
+    "label": "NBA game",
+    "value": 48
+   },
+   {
+    "label": "NFL game",
+    "value": 60
+   },
+   {
+    "label": "Soccer match",
+    "value": 90
+   },
+   {
+    "label": "Day of Test cricket",
+    "value": 360
+   }
+  ]
+ },
+ {
+  "date": "2027-11-28",
+  "prompt": "Order these ways to get around by year invented, oldest to newest",
+  "hint": "oldest → newest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Steam locomotive",
+    "value": 1804
+   },
+   {
+    "label": "Draisine (early bicycle)",
+    "value": 1817
+   },
+   {
+    "label": "Benz Motorwagen",
+    "value": 1886
+   },
+   {
+    "label": "Airplane",
+    "value": 1903
+   },
+   {
+    "label": "Practical helicopter",
+    "value": 1939
+   },
+   {
+    "label": "Segway",
+    "value": 2001
+   }
+  ]
+ },
+ {
+  "date": "2027-11-29",
+  "prompt": "Order these arcade games by release year, oldest to newest",
+  "hint": "oldest → newest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Pong",
+    "value": 1972
+   },
+   {
+    "label": "Space Invaders",
+    "value": 1978
+   },
+   {
+    "label": "Donkey Kong",
+    "value": 1981
+   },
+   {
+    "label": "Gauntlet",
+    "value": 1985
+   },
+   {
+    "label": "Street Fighter II",
+    "value": 1991
+   },
+   {
+    "label": "Dance Dance Revolution",
+    "value": 1998
+   }
+  ]
+ },
+ {
+  "date": "2027-11-30",
+  "prompt": "Order these Mark Twain books by publication year, oldest to newest",
+  "hint": "oldest → newest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "The Innocents Abroad",
+    "value": 1869
+   },
+   {
+    "label": "Roughing It",
+    "value": 1872
+   },
+   {
+    "label": "Tom Sawyer",
+    "value": 1876
+   },
+   {
+    "label": "Huckleberry Finn",
+    "value": 1884
+   },
+   {
+    "label": "A Connecticut Yankee",
+    "value": 1889
+   },
+   {
+    "label": "Pudd'nhead Wilson",
+    "value": 1894
+   }
+  ]
+ },
+ {
+  "date": "2027-12-01",
+  "prompt": "Order these Christmas songs by year written, oldest to newest",
+  "hint": "oldest → newest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Silent Night",
+    "value": 1818
+   },
+   {
+    "label": "Jingle Bells",
+    "value": 1857
+   },
+   {
+    "label": "White Christmas",
+    "value": 1942
+   },
+   {
+    "label": "Rudolph the Red-Nosed Reindeer",
+    "value": 1949
+   },
+   {
+    "label": "Feliz Navidad",
+    "value": 1970
+   },
+   {
+    "label": "All I Want for Christmas",
+    "value": 1994
+   }
+  ]
+ },
+ {
+  "date": "2027-12-02",
+  "prompt": "Order these sports by first Olympic appearance, earliest to latest",
+  "hint": "earliest → latest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Figure skating",
+    "value": 1908
+   },
+   {
+    "label": "Ice hockey",
+    "value": 1920
+   },
+   {
+    "label": "Bobsleigh",
+    "value": 1924
+   },
+   {
+    "label": "Alpine skiing",
+    "value": 1936
+   },
+   {
+    "label": "Biathlon",
+    "value": 1960
+   },
+   {
+    "label": "Snowboarding",
+    "value": 1998
+   }
+  ]
+ },
+ {
+  "date": "2027-12-03",
+  "prompt": "Order these Christmas traditions by when they began, earliest to latest",
+  "hint": "earliest → latest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Christmas card",
+    "value": 1843
+   },
+   {
+    "label": "Electric Christmas lights",
+    "value": 1882
+   },
+   {
+    "label": "Printed Advent calendar",
+    "value": 1908
+   },
+   {
+    "label": "Rockefeller Center tree",
+    "value": 1931
+   },
+   {
+    "label": "Rudolph the reindeer",
+    "value": 1939
+   },
+   {
+    "label": "Elf on the Shelf",
+    "value": 2005
+   }
+  ]
+ },
+ {
+  "date": "2027-12-04",
+  "prompt": "Order these gold rushes by year, earliest to latest",
+  "hint": "earliest → latest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Georgia Gold Rush",
+    "value": 1829
+   },
+   {
+    "label": "California Gold Rush",
+    "value": 1848
+   },
+   {
+    "label": "Victorian Gold Rush",
+    "value": 1851
+   },
+   {
+    "label": "Witwatersrand Gold Rush",
+    "value": 1886
+   },
+   {
+    "label": "Klondike Gold Rush",
+    "value": 1896
+   },
+   {
+    "label": "Nome Gold Rush",
+    "value": 1899
+   }
+  ]
+ },
+ {
+  "date": "2027-12-05",
+  "prompt": "Order these cars by debut year, oldest to newest",
+  "hint": "oldest → newest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Ford Model T",
+    "value": 1908
+   },
+   {
+    "label": "Volkswagen Beetle",
+    "value": 1938
+   },
+   {
+    "label": "Willys Jeep",
+    "value": 1941
+   },
+   {
+    "label": "Ford Mustang",
+    "value": 1964
+   },
+   {
+    "label": "Toyota Prius",
+    "value": 1997
+   },
+   {
+    "label": "Tesla Model S",
+    "value": 2012
+   }
+  ]
+ },
+ {
+  "date": "2027-12-06",
+  "prompt": "Order these Santa Claus milestones chronologically, earliest to latest",
+  "hint": "earliest → latest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "A Visit from St. Nicholas",
+    "value": 1823
+   },
+   {
+    "label": "Nast's first Santa drawing",
+    "value": 1863
+   },
+   {
+    "label": "'Yes, Virginia' editorial",
+    "value": 1897
+   },
+   {
+    "label": "Coca-Cola Santa ads",
+    "value": 1931
+   },
+   {
+    "label": "Miracle on 34th Street",
+    "value": 1947
+   },
+   {
+    "label": "NORAD Tracks Santa",
+    "value": 1955
+   }
+  ]
+ },
+ {
+  "date": "2027-12-07",
+  "prompt": "Order these Hawaiian islands by area, smallest to largest",
+  "hint": "smallest → largest",
+  "unit": "measure",
+  "items": [
+   {
+    "label": "Niihau",
+    "value": 180
+   },
+   {
+    "label": "Lanai",
+    "value": 364
+   },
+   {
+    "label": "Molokai",
+    "value": 673
+   },
+   {
+    "label": "Oahu",
+    "value": 1545
+   },
+   {
+    "label": "Maui",
+    "value": 1883
+   },
+   {
+    "label": "Big Island",
+    "value": 10432
+   }
+  ]
+ },
+ {
+  "date": "2027-12-08",
+  "prompt": "Order these planets by length of their year, shortest to longest",
+  "hint": "shortest → longest",
+  "unit": "measure",
+  "items": [
+   {
+    "label": "Mercury",
+    "value": 88
+   },
+   {
+    "label": "Venus",
+    "value": 225
+   },
+   {
+    "label": "Earth",
+    "value": 365
+   },
+   {
+    "label": "Mars",
+    "value": 687
+   },
+   {
+    "label": "Jupiter",
+    "value": 4333
+   },
+   {
+    "label": "Saturn",
+    "value": 10759
+   }
+  ]
+ },
+ {
+  "date": "2027-12-09",
+  "prompt": "Order these temperatures (°C), coldest to warmest",
+  "hint": "coldest → warmest",
+  "unit": "measure",
+  "items": [
+   {
+    "label": "Absolute zero",
+    "value": -273.15
+   },
+   {
+    "label": "Liquid nitrogen",
+    "value": -196
+   },
+   {
+    "label": "Coldest recorded on Earth",
+    "value": -89.2
+   },
+   {
+    "label": "Dry ice",
+    "value": -78.5
+   },
+   {
+    "label": "Home freezer",
+    "value": -18
+   },
+   {
+    "label": "Water freezes",
+    "value": 0
+   }
+  ]
+ },
+ {
+  "date": "2027-12-10",
+  "prompt": "Order these Nobel Peace Prize winners by year, earliest to latest",
+  "hint": "earliest → latest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Theodore Roosevelt",
+    "value": 1906
+   },
+   {
+    "label": "Martin Luther King Jr.",
+    "value": 1964
+   },
+   {
+    "label": "Mother Teresa",
+    "value": 1979
+   },
+   {
+    "label": "Nelson Mandela",
+    "value": 1993
+   },
+   {
+    "label": "Barack Obama",
+    "value": 2009
+   },
+   {
+    "label": "Malala Yousafzai",
+    "value": 2014
+   }
+  ]
+ },
+ {
+  "date": "2027-12-11",
+  "prompt": "Order these toys by year introduced, oldest to newest",
+  "hint": "oldest → newest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Teddy bear",
+    "value": 1902
+   },
+   {
+    "label": "Slinky",
+    "value": 1945
+   },
+   {
+    "label": "Barbie",
+    "value": 1959
+   },
+   {
+    "label": "G.I. Joe",
+    "value": 1964
+   },
+   {
+    "label": "Cabbage Patch Kids",
+    "value": 1982
+   },
+   {
+    "label": "Furby",
+    "value": 1998
+   }
+  ]
+ },
+ {
+  "date": "2027-12-12",
+  "prompt": "Order these Christmas movies by release year, oldest to newest",
+  "hint": "oldest → newest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "It's a Wonderful Life",
+    "value": 1946
+   },
+   {
+    "label": "White Christmas (film)",
+    "value": 1954
+   },
+   {
+    "label": "A Christmas Story",
+    "value": 1983
+   },
+   {
+    "label": "Home Alone",
+    "value": 1990
+   },
+   {
+    "label": "Elf",
+    "value": 2003
+   },
+   {
+    "label": "Klaus",
+    "value": 2019
+   }
+  ]
+ },
+ {
+  "date": "2027-12-13",
+  "prompt": "Order these clothing inventions by year, oldest to newest",
+  "hint": "oldest → newest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Blue jeans",
+    "value": 1873
+   },
+   {
+    "label": "Zipper",
+    "value": 1913
+   },
+   {
+    "label": "Nylon stockings",
+    "value": 1939
+   },
+   {
+    "label": "Bikini",
+    "value": 1946
+   },
+   {
+    "label": "Velcro",
+    "value": 1955
+   },
+   {
+    "label": "Spandex",
+    "value": 1958
+   }
+  ]
+ },
+ {
+  "date": "2027-12-14",
+  "prompt": "Order these Antarctic milestones chronologically, earliest to latest",
+  "hint": "earliest → latest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Cook crosses Antarctic Circle",
+    "value": 1773
+   },
+   {
+    "label": "Ross maps the Ross Sea",
+    "value": 1841
+   },
+   {
+    "label": "Amundsen reaches the Pole",
+    "value": 1911
+   },
+   {
+    "label": "Shackleton's Endurance sails",
+    "value": 1914
+   },
+   {
+    "label": "Byrd flies over the Pole",
+    "value": 1929
+   },
+   {
+    "label": "First overland crossing",
+    "value": 1958
+   }
+  ]
+ },
+ {
+  "date": "2027-12-15",
+  "prompt": "Order these Arctic animals by typical adult weight, lightest to heaviest",
+  "hint": "lightest → heaviest",
+  "unit": "measure",
+  "items": [
+   {
+    "label": "Snowy owl",
+    "value": 2
+   },
+   {
+    "label": "Arctic fox",
+    "value": 4
+   },
+   {
+    "label": "Arctic wolf",
+    "value": 45
+   },
+   {
+    "label": "Reindeer",
+    "value": 150
+   },
+   {
+    "label": "Polar bear",
+    "value": 450
+   },
+   {
+    "label": "Walrus",
+    "value": 1200
+   }
+  ]
+ },
+ {
+  "date": "2027-12-16",
+  "prompt": "Order these puzzles by year invented, oldest to newest",
+  "hint": "oldest → newest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Jigsaw puzzle",
+    "value": 1766
+   },
+   {
+    "label": "Fifteen puzzle",
+    "value": 1880
+   },
+   {
+    "label": "Crossword",
+    "value": 1913
+   },
+   {
+    "label": "Rubik's Cube",
+    "value": 1974
+   },
+   {
+    "label": "Sudoku",
+    "value": 1979
+   },
+   {
+    "label": "Wordle",
+    "value": 2021
+   }
+  ]
+ },
+ {
+  "date": "2027-12-17",
+  "prompt": "Order these computers by release year, oldest to newest",
+  "hint": "oldest → newest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "ENIAC",
+    "value": 1945
+   },
+   {
+    "label": "Apple II",
+    "value": 1977
+   },
+   {
+    "label": "IBM PC",
+    "value": 1981
+   },
+   {
+    "label": "Macintosh",
+    "value": 1984
+   },
+   {
+    "label": "iMac",
+    "value": 1998
+   },
+   {
+    "label": "MacBook Air",
+    "value": 2008
+   }
+  ]
+ },
+ {
+  "date": "2027-12-18",
+  "prompt": "Order these dinosaurs by typical length, shortest to longest",
+  "hint": "shortest → longest",
+  "unit": "measure",
+  "items": [
+   {
+    "label": "Compsognathus",
+    "value": 1
+   },
+   {
+    "label": "Velociraptor",
+    "value": 2
+   },
+   {
+    "label": "Triceratops",
+    "value": 9
+   },
+   {
+    "label": "Tyrannosaurus rex",
+    "value": 12
+   },
+   {
+    "label": "Brachiosaurus",
+    "value": 22
+   },
+   {
+    "label": "Argentinosaurus",
+    "value": 35
+   }
+  ]
+ },
+ {
+  "date": "2027-12-19",
+  "prompt": "Order these toy companies by founding year, oldest to newest",
+  "hint": "oldest → newest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Nintendo",
+    "value": 1889
+   },
+   {
+    "label": "Hasbro",
+    "value": 1923
+   },
+   {
+    "label": "Fisher-Price",
+    "value": 1930
+   },
+   {
+    "label": "LEGO",
+    "value": 1932
+   },
+   {
+    "label": "Mattel",
+    "value": 1945
+   },
+   {
+    "label": "Bandai",
+    "value": 1950
+   }
+  ]
+ },
+ {
+  "date": "2027-12-20",
+  "prompt": "Order these continents by area, smallest to largest",
+  "hint": "smallest → largest",
+  "unit": "measure",
+  "items": [
+   {
+    "label": "Australia",
+    "value": 8.6
+   },
+   {
+    "label": "Europe",
+    "value": 10.2
+   },
+   {
+    "label": "Antarctica",
+    "value": 14.2
+   },
+   {
+    "label": "South America",
+    "value": 17.8
+   },
+   {
+    "label": "North America",
+    "value": 24.7
+   },
+   {
+    "label": "Africa",
+    "value": 30.4
+   }
+  ]
+ },
+ {
+  "date": "2027-12-21",
+  "prompt": "Order these sports by when they were invented, earliest to latest",
+  "hint": "earliest → latest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Golf",
+    "value": 1457
+   },
+   {
+    "label": "Badminton",
+    "value": 1873
+   },
+   {
+    "label": "Ice hockey (indoor)",
+    "value": 1875
+   },
+   {
+    "label": "Basketball",
+    "value": 1891
+   },
+   {
+    "label": "Volleyball",
+    "value": 1895
+   },
+   {
+    "label": "Snowboarding (Snurfer)",
+    "value": 1965
+   }
+  ]
+ },
+ {
+  "date": "2027-12-22",
+  "prompt": "Order these Christmas TV specials by first airing, oldest to newest",
+  "hint": "oldest → newest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Rudolph (TV special)",
+    "value": 1964
+   },
+   {
+    "label": "How the Grinch Stole Christmas",
+    "value": 1966
+   },
+   {
+    "label": "Frosty the Snowman",
+    "value": 1969
+   },
+   {
+    "label": "The Year Without a Santa Claus",
+    "value": 1974
+   },
+   {
+    "label": "Olive, the Other Reindeer",
+    "value": 1999
+   },
+   {
+    "label": "Prep & Landing",
+    "value": 2009
+   }
+  ]
+ },
+ {
+  "date": "2027-12-23",
+  "prompt": "Order these electronic inventions by year, oldest to newest",
+  "hint": "oldest → newest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Electric telegraph",
+    "value": 1837
+   },
+   {
+    "label": "Telephone",
+    "value": 1876
+   },
+   {
+    "label": "Radio",
+    "value": 1895
+   },
+   {
+    "label": "Television",
+    "value": 1927
+   },
+   {
+    "label": "Transistor",
+    "value": 1947
+   },
+   {
+    "label": "Integrated circuit",
+    "value": 1958
+   }
+  ]
+ },
+ {
+  "date": "2027-12-24",
+  "prompt": "Order these Christmas-season events chronologically, earliest to latest",
+  "hint": "earliest → latest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Crossing of the Delaware",
+    "value": 1776
+   },
+   {
+    "label": "Silent Night first sung",
+    "value": 1818
+   },
+   {
+    "label": "A Christmas Carol published",
+    "value": 1843
+   },
+   {
+    "label": "Christmas made US holiday",
+    "value": 1870
+   },
+   {
+    "label": "Christmas truce of WWI",
+    "value": 1914
+   },
+   {
+    "label": "Apollo 8 orbits the Moon",
+    "value": 1968
+   }
+  ]
+ },
+ {
+  "date": "2027-12-25",
+  "prompt": "Order these Christmas characters by first appearance, earliest to latest",
+  "hint": "earliest → latest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "The Nutcracker",
+    "value": 1816
+   },
+   {
+    "label": "Ebenezer Scrooge",
+    "value": 1843
+   },
+   {
+    "label": "Rudolph",
+    "value": 1939
+   },
+   {
+    "label": "Frosty the Snowman",
+    "value": 1950
+   },
+   {
+    "label": "The Grinch",
+    "value": 1957
+   },
+   {
+    "label": "Buddy the Elf",
+    "value": 2003
+   }
+  ]
+ },
+ {
+  "date": "2027-12-26",
+  "prompt": "Order these boxers by year of first world title, earliest to latest",
+  "hint": "earliest → latest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Jack Johnson",
+    "value": 1908
+   },
+   {
+    "label": "Jack Dempsey",
+    "value": 1919
+   },
+   {
+    "label": "Joe Louis",
+    "value": 1937
+   },
+   {
+    "label": "Muhammad Ali",
+    "value": 1964
+   },
+   {
+    "label": "Mike Tyson",
+    "value": 1986
+   },
+   {
+    "label": "Floyd Mayweather",
+    "value": 1998
+   }
+  ]
+ },
+ {
+  "date": "2027-12-27",
+  "prompt": "Order these vaccines by year introduced, oldest to newest",
+  "hint": "oldest → newest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Smallpox",
+    "value": 1796
+   },
+   {
+    "label": "Rabies",
+    "value": 1885
+   },
+   {
+    "label": "Diphtheria",
+    "value": 1923
+   },
+   {
+    "label": "Polio",
+    "value": 1955
+   },
+   {
+    "label": "Measles",
+    "value": 1963
+   },
+   {
+    "label": "HPV",
+    "value": 2006
+   }
+  ]
+ },
+ {
+  "date": "2027-12-28",
+  "prompt": "Order these movie milestones chronologically, earliest to latest",
+  "hint": "earliest → latest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Lumière film screening",
+    "value": 1895
+   },
+   {
+    "label": "First feature-length film",
+    "value": 1906
+   },
+   {
+    "label": "First talkie",
+    "value": 1927
+   },
+   {
+    "label": "First Technicolor feature",
+    "value": 1935
+   },
+   {
+    "label": "First CinemaScope film",
+    "value": 1953
+   },
+   {
+    "label": "First all-CGI feature film",
+    "value": 1995
+   }
+  ]
+ },
+ {
+  "date": "2027-12-29",
+  "prompt": "Order these calendars and time systems by start year, earliest to latest",
+  "hint": "earliest → latest",
+  "unit": "year",
+  "items": [
+   {
+    "label": "Maya Long Count",
+    "value": -3114
+   },
+   {
+    "label": "Julian calendar",
+    "value": -45
+   },
+   {
+    "label": "Gregorian calendar",
+    "value": 1582
+   },
+   {
+    "label": "French Republican calendar",
+    "value": 1793
+   },
+   {
+    "label": "Unix time",
+    "value": 1970
+   },
+   {
+    "label": "ISO week date",
+    "value": 1988
+   }
+  ]
+ },
+ {
+  "date": "2027-12-30",
+  "prompt": "Order these winter athletes by typical top speed, slowest to fastest",
+  "hint": "slowest → fastest",
+  "unit": "measure",
+  "items": [
+   {
+    "label": "Curling stone",
+    "value": 7
+   },
+   {
+    "label": "Cross-country skier",
+    "value": 25
+   },
+   {
+    "label": "Speed skater",
+    "value": 60
+   },
+   {
+    "label": "Downhill skier",
+    "value": 130
+   },
+   {
+    "label": "Bobsled",
+    "value": 150
+   },
+   {
+    "label": "Speed skier",
+    "value": 255
+   }
+  ]
+ },
+ {
+  "date": "2027-12-31",
+  "prompt": "Order these places by when they ring in the New Year, first to last",
+  "hint": "first → last",
+  "unit": "exact",
+  "items": [
+   {
+    "label": "Kiribati (Line Islands)",
+    "value": 14
+   },
+   {
+    "label": "New Zealand",
+    "value": 13
+   },
+   {
+    "label": "Sydney",
+    "value": 11
+   },
+   {
+    "label": "Tokyo",
+    "value": 9
+   },
+   {
+    "label": "London",
+    "value": 0
+   },
+   {
+    "label": "Honolulu",
+    "value": -10
+   }
+  ]
+ }
+]
