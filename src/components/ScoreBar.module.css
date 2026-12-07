@@ -83,6 +83,6 @@
 .used {
   background: var(--accent);
   border-color: var(--accent);
-  color: #fff;
+  color: var(--on-accent);
   box-shadow: 0 0 6px rgba(255,107,74,0.35);
 }
