@@ -1,0 +1,169 @@
+[
+  {
+    "date": "2026-12-12",
+    "prompt": "Order these Christmas songs by release year, oldest to newest",
+    "hint": "oldest → newest",
+    "unit": "year",
+    "items": [
+      {
+        "label": "White Christmas",
+        "value": 1942,
+        "note": "Bing Crosby"
+      },
+      {
+        "label": "Rudolph the Red-Nosed Reindeer",
+        "value": 1949,
+        "note": "Gene Autry"
+      },
+      {
+        "label": "Jingle Bell Rock",
+        "value": 1957
+      },
+      {
+        "label": "Feliz Navidad",
+        "value": 1970
+      },
+      {
+        "label": "Last Christmas",
+        "value": 1984
+      },
+      {
+        "label": "All I Want for Christmas",
+        "value": 1994,
+        "note": "Mariah Carey"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "prompt": "Order these gifts from \"The Twelve Days of Christmas\" by verse, first to last",
+    "hint": "first → last",
+    "unit": "exact",
+    "items": [
+      {
+        "label": "Turtle doves",
+        "value": 2
+      },
+      {
+        "label": "Gold rings",
+        "value": 5
+      },
+      {
+        "label": "Swans a-swimming",
+        "value": 7
+      },
+      {
+        "label": "Ladies dancing",
+        "value": 9
+      },
+      {
+        "label": "Pipers piping",
+        "value": 11
+      },
+      {
+        "label": "Drummers drumming",
+        "value": 12
+      }
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "prompt": "Order these Rocky films by release year, oldest to newest",
+    "hint": "oldest → newest",
+    "unit": "year",
+    "items": [
+      {
+        "label": "Rocky",
+        "value": 1976
+      },
+      {
+        "label": "Rocky II",
+        "value": 1979
+      },
+      {
+        "label": "Rocky III",
+        "value": 1982
+      },
+      {
+        "label": "Rocky IV",
+        "value": 1985
+      },
+      {
+        "label": "Rocky Balboa",
+        "value": 2006
+      },
+      {
+        "label": "Creed",
+        "value": 2015
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "prompt": "Order these countries by the year women won the right to vote, earliest to latest",
+    "hint": "earliest → latest",
+    "unit": "year",
+    "items": [
+      {
+        "label": "New Zealand",
+        "value": 1893
+      },
+      {
+        "label": "Finland",
+        "value": 1906
+      },
+      {
+        "label": "Canada",
+        "value": 1918,
+        "note": "federal elections"
+      },
+      {
+        "label": "Japan",
+        "value": 1945,
+        "note": "law passed Dec 1945; first vote 1946"
+      },
+      {
+        "label": "Switzerland",
+        "value": 1971,
+        "note": "federal"
+      },
+      {
+        "label": "Saudi Arabia",
+        "value": 2015,
+        "note": "municipal elections"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "prompt": "Order these aviation firsts chronologically, earliest to latest",
+    "hint": "earliest → latest",
+    "unit": "year",
+    "items": [
+      {
+        "label": "First hot-air balloon flight",
+        "value": 1783
+      },
+      {
+        "label": "Wright brothers' first flight",
+        "value": 1903
+      },
+      {
+        "label": "Lindbergh crosses the Atlantic",
+        "value": 1927
+      },
+      {
+        "label": "Earhart's solo Atlantic flight",
+        "value": 1932
+      },
+      {
+        "label": "Sound barrier broken",
+        "value": 1947
+      },
+      {
+        "label": "Boeing 747 enters service",
+        "value": 1970
+      }
+    ]
+  }
+]

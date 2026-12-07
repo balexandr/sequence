@@ -4280,44 +4280,44 @@
     "hint": "smallest → largest"
   },
   "2026-12-12": {
-    "prompt": "Order these countries by number of cars per 1000 people, fewest to most",
+    "prompt": "Order these Christmas songs by release year, oldest to newest",
     "items": [
-      "Brazil",
-      "Italy",
-      "United States",
-      "Ethiopia",
-      "India",
-      "China"
+      "Last Christmas",
+      "All I Want for Christmas",
+      "Jingle Bell Rock",
+      "Rudolph the Red-Nosed Reindeer",
+      "Feliz Navidad",
+      "White Christmas"
     ],
     "answer": [
-      "Ethiopia",
-      "India",
-      "China",
-      "Brazil",
-      "Italy",
-      "United States"
+      "White Christmas",
+      "Rudolph the Red-Nosed Reindeer",
+      "Jingle Bell Rock",
+      "Feliz Navidad",
+      "Last Christmas",
+      "All I Want for Christmas"
     ],
-    "hint": "fewest → most cars per capita"
+    "hint": "oldest → newest"
   },
   "2026-12-13": {
-    "prompt": "Order these countries by beer consumption per capita (alternative), lowest to highest",
+    "prompt": "Order these gifts from \"The Twelve Days of Christmas\" by verse, first to last",
     "items": [
-      "Portugal",
-      "Ireland",
-      "Czech Republic",
-      "Saudi Arabia",
-      "Algeria",
-      "Morocco"
+      "Ladies dancing",
+      "Swans a-swimming",
+      "Gold rings",
+      "Drummers drumming",
+      "Pipers piping",
+      "Turtle doves"
     ],
     "answer": [
-      "Saudi Arabia",
-      "Algeria",
-      "Morocco",
-      "Portugal",
-      "Ireland",
-      "Czech Republic"
+      "Turtle doves",
+      "Gold rings",
+      "Swans a-swimming",
+      "Ladies dancing",
+      "Pipers piping",
+      "Drummers drumming"
     ],
-    "hint": "lowest → highest beer consumption"
+    "hint": "first → last"
   },
   "2026-12-14": {
     "prompt": "Order these US national parks by area, smallest to largest",
@@ -4340,64 +4340,64 @@
     "hint": "smallest → largest"
   },
   "2026-12-15": {
-    "prompt": "Order these countries by total wine production, smallest to largest",
+    "prompt": "Order these Rocky films by release year, oldest to newest",
     "items": [
-      "United States",
-      "Germany",
-      "Italy",
-      "Uruguay",
-      "South Africa",
-      "Portugal"
+      "Rocky IV",
+      "Rocky Balboa",
+      "Rocky II",
+      "Rocky III",
+      "Rocky",
+      "Creed"
     ],
     "answer": [
-      "Uruguay",
-      "South Africa",
-      "Portugal",
-      "United States",
-      "Germany",
-      "Italy"
+      "Rocky",
+      "Rocky II",
+      "Rocky III",
+      "Rocky IV",
+      "Rocky Balboa",
+      "Creed"
     ],
-    "hint": "smallest → largest wine production"
+    "hint": "oldest → newest"
   },
   "2026-12-16": {
-    "prompt": "Order these countries by number of UNESCO-listed intangible cultural heritages, fewest to most",
+    "prompt": "Order these countries by the year women won the right to vote, earliest to latest",
     "items": [
-      "New Zealand",
-      "Brazil",
+      "Saudi Arabia",
       "Japan",
-      "South Korea",
-      "China",
-      "France"
+      "Finland",
+      "Switzerland",
+      "Canada",
+      "New Zealand"
     ],
     "answer": [
       "New Zealand",
-      "Brazil",
-      "South Korea",
+      "Finland",
+      "Canada",
       "Japan",
-      "France",
-      "China"
+      "Switzerland",
+      "Saudi Arabia"
     ],
-    "hint": "fewest → most intangible heritages"
+    "hint": "earliest → latest"
   },
   "2026-12-17": {
-    "prompt": "Order these countries by happiness index score, least to most happy (2023 World Happiness Report)",
+    "prompt": "Order these aviation firsts chronologically, earliest to latest",
     "items": [
-      "Venezuela",
-      "Latvia",
-      "Finland",
-      "Afghanistan",
-      "Zimbabwe",
-      "Lebanon"
+      "Boeing 747 enters service",
+      "First hot-air balloon flight",
+      "Wright brothers' first flight",
+      "Sound barrier broken",
+      "Lindbergh crosses the Atlantic",
+      "Earhart's solo Atlantic flight"
     ],
     "answer": [
-      "Afghanistan",
-      "Zimbabwe",
-      "Lebanon",
-      "Venezuela",
-      "Latvia",
-      "Finland"
+      "First hot-air balloon flight",
+      "Wright brothers' first flight",
+      "Lindbergh crosses the Atlantic",
+      "Earhart's solo Atlantic flight",
+      "Sound barrier broken",
+      "Boeing 747 enters service"
     ],
-    "hint": "least → most happy"
+    "hint": "earliest → latest"
   },
   "2026-12-18": {
     "prompt": "Order these continents by land area, smallest to largest",
@@ -6466,7 +6466,7 @@
       "Civil War Begins",
       "California Gold Rush",
       "Transcontinental Railroad Completed",
-      "Wright Brothers' First Flight",
+      "Statue of Liberty Dedicated",
       "Louisiana Purchase"
     ],
     "answer": [
@@ -6475,7 +6475,1827 @@
       "California Gold Rush",
       "Civil War Begins",
       "Transcontinental Railroad Completed",
-      "Wright Brothers' First Flight"
+      "Statue of Liberty Dedicated"
+    ],
+    "hint": "earliest → latest"
+  },
+  "2027-04-01": {
+    "prompt": "Order these Olympic track events by distance, shortest to longest",
+    "items": [
+      "Marathon",
+      "1500 meters",
+      "5000 meters",
+      "10,000 meters",
+      "400 meters",
+      "100 meters"
+    ],
+    "answer": [
+      "100 meters",
+      "400 meters",
+      "1500 meters",
+      "5000 meters",
+      "10,000 meters",
+      "Marathon"
+    ],
+    "hint": "shortest → longest"
+  },
+  "2027-04-02": {
+    "prompt": "Order these MLB ballparks by opening year, oldest to newest",
+    "items": [
+      "Truist Park",
+      "Yankee Stadium (new)",
+      "Wrigley Field",
+      "Fenway Park",
+      "Dodger Stadium",
+      "Camden Yards"
+    ],
+    "answer": [
+      "Fenway Park",
+      "Wrigley Field",
+      "Dodger Stadium",
+      "Camden Yards",
+      "Yankee Stadium (new)",
+      "Truist Park"
+    ],
+    "hint": "oldest → newest"
+  },
+  "2027-04-03": {
+    "prompt": "Order these units of digital storage, smallest to largest",
+    "items": [
+      "Kilobyte",
+      "Megabyte",
+      "Gigabyte",
+      "Terabyte",
+      "Bit",
+      "Byte"
+    ],
+    "answer": [
+      "Bit",
+      "Byte",
+      "Kilobyte",
+      "Megabyte",
+      "Gigabyte",
+      "Terabyte"
+    ],
+    "hint": "smallest → largest"
+  },
+  "2027-04-04": {
+    "prompt": "Order these birds by typical adult weight, lightest to heaviest",
+    "items": [
+      "Bald eagle",
+      "House sparrow",
+      "Emu",
+      "Hummingbird",
+      "Ostrich",
+      "Pigeon"
+    ],
+    "answer": [
+      "Hummingbird",
+      "House sparrow",
+      "Pigeon",
+      "Bald eagle",
+      "Emu",
+      "Ostrich"
+    ],
+    "hint": "lightest → heaviest"
+  },
+  "2027-04-05": {
+    "prompt": "Order these kinds of light and radiation by wavelength, shortest to longest",
+    "items": [
+      "Ultraviolet",
+      "Gamma rays",
+      "X-rays",
+      "Radio waves",
+      "Infrared",
+      "Microwaves"
+    ],
+    "answer": [
+      "Gamma rays",
+      "X-rays",
+      "Ultraviolet",
+      "Infrared",
+      "Microwaves",
+      "Radio waves"
+    ],
+    "hint": "shortest → longest"
+  },
+  "2027-04-06": {
+    "prompt": "Order these famous bridges by opening year, oldest to newest",
+    "items": [
+      "Tower Bridge",
+      "Verrazzano-Narrows",
+      "Brooklyn Bridge",
+      "Golden Gate Bridge",
+      "Millau Viaduct",
+      "Sydney Harbour Bridge"
+    ],
+    "answer": [
+      "Brooklyn Bridge",
+      "Tower Bridge",
+      "Sydney Harbour Bridge",
+      "Golden Gate Bridge",
+      "Verrazzano-Narrows",
+      "Millau Viaduct"
+    ],
+    "hint": "oldest → newest"
+  },
+  "2027-04-07": {
+    "prompt": "Order these baseball moments chronologically, earliest to latest",
+    "items": [
+      "Ripken's 2,131st game",
+      "Jackie Robinson debuts",
+      "Gehrig's farewell speech",
+      "Ruth hits 60 homers",
+      "Aaron's 715th homer",
+      "Bonds hits 73 homers"
+    ],
+    "answer": [
+      "Ruth hits 60 homers",
+      "Gehrig's farewell speech",
+      "Jackie Robinson debuts",
+      "Aaron's 715th homer",
+      "Ripken's 2,131st game",
+      "Bonds hits 73 homers"
+    ],
+    "hint": "earliest → latest"
+  },
+  "2027-04-08": {
+    "prompt": "Order these kitchen measures by volume, smallest to largest",
+    "items": [
+      "Fluid ounce",
+      "Cup",
+      "Teaspoon",
+      "Pint",
+      "Quart",
+      "Tablespoon"
+    ],
+    "answer": [
+      "Teaspoon",
+      "Tablespoon",
+      "Fluid ounce",
+      "Cup",
+      "Pint",
+      "Quart"
+    ],
+    "hint": "smallest → largest"
+  },
+  "2027-04-09": {
+    "prompt": "Order these Wes Anderson films by release year, oldest to newest",
+    "items": [
+      "Fantastic Mr. Fox",
+      "Moonrise Kingdom",
+      "Rushmore",
+      "The Grand Budapest Hotel",
+      "The Life Aquatic",
+      "The Royal Tenenbaums"
+    ],
+    "answer": [
+      "Rushmore",
+      "The Royal Tenenbaums",
+      "The Life Aquatic",
+      "Fantastic Mr. Fox",
+      "Moonrise Kingdom",
+      "The Grand Budapest Hotel"
+    ],
+    "hint": "oldest → newest"
+  },
+  "2027-04-10": {
+    "prompt": "Order these playing surfaces by length, shortest to longest",
+    "items": [
+      "Bowling lane",
+      "Ping-pong table",
+      "NBA basketball court",
+      "NHL hockey rink",
+      "NFL football field",
+      "Tennis court"
+    ],
+    "answer": [
+      "Ping-pong table",
+      "Bowling lane",
+      "Tennis court",
+      "NBA basketball court",
+      "NHL hockey rink",
+      "NFL football field"
+    ],
+    "hint": "shortest → longest"
+  },
+  "2027-04-11": {
+    "prompt": "Order these Studio Ghibli films by release year, oldest to newest",
+    "items": [
+      "Howl's Moving Castle",
+      "Spirited Away",
+      "Porco Rosso",
+      "My Neighbor Totoro",
+      "Princess Mononoke",
+      "Castle in the Sky"
+    ],
+    "answer": [
+      "Castle in the Sky",
+      "My Neighbor Totoro",
+      "Porco Rosso",
+      "Princess Mononoke",
+      "Spirited Away",
+      "Howl's Moving Castle"
+    ],
+    "hint": "oldest → newest"
+  },
+  "2027-04-12": {
+    "prompt": "Order these temperatures, coldest to hottest",
+    "items": [
+      "Water freezes",
+      "Surface of the Sun",
+      "Human body",
+      "Absolute zero",
+      "Water boils",
+      "Dry ice"
+    ],
+    "answer": [
+      "Absolute zero",
+      "Dry ice",
+      "Water freezes",
+      "Human body",
+      "Water boils",
+      "Surface of the Sun"
+    ],
+    "hint": "coldest → hottest"
+  },
+  "2027-04-13": {
+    "prompt": "Order these Dr. Seuss books by publication year, oldest to newest",
+    "items": [
+      "The Lorax",
+      "Fox in Socks",
+      "Oh, the Places You'll Go!",
+      "The Cat in the Hat",
+      "Horton Hears a Who!",
+      "Green Eggs and Ham"
+    ],
+    "answer": [
+      "Horton Hears a Who!",
+      "The Cat in the Hat",
+      "Green Eggs and Ham",
+      "Fox in Socks",
+      "The Lorax",
+      "Oh, the Places You'll Go!"
+    ],
+    "hint": "oldest → newest"
+  },
+  "2027-04-14": {
+    "prompt": "Order these Roman numerals by value, lowest to highest",
+    "items": [
+      "CD",
+      "IX",
+      "XL",
+      "LX",
+      "MC",
+      "XC"
+    ],
+    "answer": [
+      "IX",
+      "XL",
+      "LX",
+      "XC",
+      "CD",
+      "MC"
+    ],
+    "hint": "lowest → highest"
+  },
+  "2027-04-15": {
+    "prompt": "Order these ocean liners by maiden voyage, earliest to latest",
+    "items": [
+      "RMS Queen Mary",
+      "RMS Lusitania",
+      "SS United States",
+      "Queen Elizabeth 2",
+      "RMS Titanic",
+      "Queen Mary 2"
+    ],
+    "answer": [
+      "RMS Lusitania",
+      "RMS Titanic",
+      "RMS Queen Mary",
+      "SS United States",
+      "Queen Elizabeth 2",
+      "Queen Mary 2"
+    ],
+    "hint": "earliest → latest"
+  },
+  "2027-04-16": {
+    "prompt": "Order these musical notes by length, shortest to longest",
+    "items": [
+      "Eighth note",
+      "Whole note",
+      "Half note",
+      "Sixteenth note",
+      "Double whole note",
+      "Quarter note"
+    ],
+    "answer": [
+      "Sixteenth note",
+      "Eighth note",
+      "Quarter note",
+      "Half note",
+      "Whole note",
+      "Double whole note"
+    ],
+    "hint": "shortest → longest"
+  },
+  "2027-04-17": {
+    "prompt": "Order these Super Bowl halftime headliners by year, earliest to latest",
+    "items": [
+      "Beyoncé",
+      "Prince",
+      "Lady Gaga",
+      "Rihanna",
+      "Michael Jackson",
+      "Katy Perry"
+    ],
+    "answer": [
+      "Michael Jackson",
+      "Prince",
+      "Beyoncé",
+      "Katy Perry",
+      "Lady Gaga",
+      "Rihanna"
+    ],
+    "hint": "earliest → latest"
+  },
+  "2027-04-18": {
+    "prompt": "Order these Disney princesses by film debut, earliest to latest",
+    "items": [
+      "Ariel",
+      "Mulan",
+      "Snow White",
+      "Belle",
+      "Cinderella",
+      "Aurora"
+    ],
+    "answer": [
+      "Snow White",
+      "Cinderella",
+      "Aurora",
+      "Ariel",
+      "Belle",
+      "Mulan"
+    ],
+    "hint": "earliest → latest"
+  },
+  "2027-04-19": {
+    "prompt": "Order these sneakers by release year, oldest to newest",
+    "items": [
+      "Nike Cortez",
+      "Vans Old Skool",
+      "Air Jordan 1",
+      "Nike Air Max 1",
+      "Adidas Superstar",
+      "Converse All Star"
+    ],
+    "answer": [
+      "Converse All Star",
+      "Adidas Superstar",
+      "Nike Cortez",
+      "Vans Old Skool",
+      "Air Jordan 1",
+      "Nike Air Max 1"
+    ],
+    "hint": "oldest → newest"
+  },
+  "2027-04-20": {
+    "prompt": "Order these steak doneness levels, rarest to most cooked",
+    "items": [
+      "Medium rare",
+      "Medium",
+      "Blue rare",
+      "Well done",
+      "Medium well",
+      "Rare"
+    ],
+    "answer": [
+      "Blue rare",
+      "Rare",
+      "Medium rare",
+      "Medium",
+      "Medium well",
+      "Well done"
+    ],
+    "hint": "rarest → most cooked"
+  },
+  "2027-04-21": {
+    "prompt": "Order these airlines by founding year, oldest to newest",
+    "items": [
+      "Emirates",
+      "JetBlue",
+      "KLM",
+      "Aeroflot",
+      "Pan Am",
+      "Southwest"
+    ],
+    "answer": [
+      "KLM",
+      "Aeroflot",
+      "Pan Am",
+      "Southwest",
+      "Emirates",
+      "JetBlue"
+    ],
+    "hint": "oldest → newest"
+  },
+  "2027-04-22": {
+    "prompt": "Order these layers of Earth and its sky, highest to lowest",
+    "items": [
+      "Troposphere",
+      "Exosphere",
+      "Stratosphere",
+      "Mesosphere",
+      "Earth's crust",
+      "Thermosphere"
+    ],
+    "answer": [
+      "Exosphere",
+      "Thermosphere",
+      "Mesosphere",
+      "Stratosphere",
+      "Troposphere",
+      "Earth's crust"
+    ],
+    "hint": "highest → lowest"
+  },
+  "2027-04-23": {
+    "prompt": "Order these playwrights by birth year, oldest to newest",
+    "items": [
+      "Oscar Wilde",
+      "Tennessee Williams",
+      "Molière",
+      "Sophocles",
+      "Henrik Ibsen",
+      "William Shakespeare"
+    ],
+    "answer": [
+      "Sophocles",
+      "William Shakespeare",
+      "Molière",
+      "Henrik Ibsen",
+      "Oscar Wilde",
+      "Tennessee Williams"
+    ],
+    "hint": "oldest → newest"
+  },
+  "2027-04-24": {
+    "prompt": "Order these animals by number of legs, fewest to most",
+    "items": [
+      "Ant",
+      "Snake",
+      "Chicken",
+      "Spider",
+      "Dog",
+      "Lobster"
+    ],
+    "answer": [
+      "Snake",
+      "Chicken",
+      "Dog",
+      "Ant",
+      "Spider",
+      "Lobster"
+    ],
+    "hint": "fewest → most"
+  },
+  "2027-04-25": {
+    "prompt": "Order these James Cameron films by release year, oldest to newest",
+    "items": [
+      "Titanic",
+      "Avatar",
+      "Aliens",
+      "The Terminator",
+      "Terminator 2",
+      "The Abyss"
+    ],
+    "answer": [
+      "The Terminator",
+      "Aliens",
+      "The Abyss",
+      "Terminator 2",
+      "Titanic",
+      "Avatar"
+    ],
+    "hint": "oldest → newest"
+  },
+  "2027-04-26": {
+    "prompt": "Order these Greek letters by alphabet position, first to last",
+    "items": [
+      "Gamma",
+      "Alpha",
+      "Omega",
+      "Pi",
+      "Epsilon",
+      "Lambda"
+    ],
+    "answer": [
+      "Alpha",
+      "Gamma",
+      "Epsilon",
+      "Lambda",
+      "Pi",
+      "Omega"
+    ],
+    "hint": "first → last"
+  },
+  "2027-04-27": {
+    "prompt": "Order these fictional dogs by first appearance, earliest to latest",
+    "items": [
+      "Clifford",
+      "Toto",
+      "Snoopy",
+      "Lassie",
+      "Scooby-Doo",
+      "Pluto"
+    ],
+    "answer": [
+      "Toto",
+      "Pluto",
+      "Lassie",
+      "Snoopy",
+      "Clifford",
+      "Scooby-Doo"
+    ],
+    "hint": "earliest → latest"
+  },
+  "2027-04-28": {
+    "prompt": "Order these Starbucks cup sizes, smallest to largest",
+    "items": [
+      "Short",
+      "Venti (hot)",
+      "Grande",
+      "Demi",
+      "Trenta",
+      "Tall"
+    ],
+    "answer": [
+      "Demi",
+      "Short",
+      "Tall",
+      "Grande",
+      "Venti (hot)",
+      "Trenta"
+    ],
+    "hint": "smallest → largest"
+  },
+  "2027-04-29": {
+    "prompt": "Order these national parks by year established, oldest to newest",
+    "items": [
+      "Great Smoky Mountains",
+      "Joshua Tree",
+      "Yosemite",
+      "Yellowstone",
+      "Grand Canyon",
+      "Everglades"
+    ],
+    "answer": [
+      "Yellowstone",
+      "Yosemite",
+      "Grand Canyon",
+      "Great Smoky Mountains",
+      "Everglades",
+      "Joshua Tree"
+    ],
+    "hint": "oldest → newest"
+  },
+  "2027-04-30": {
+    "prompt": "Order these horror villains by film debut, earliest to latest",
+    "items": [
+      "Leatherface",
+      "Norman Bates",
+      "Chucky",
+      "Michael Myers",
+      "Ghostface",
+      "Freddy Krueger"
+    ],
+    "answer": [
+      "Norman Bates",
+      "Leatherface",
+      "Michael Myers",
+      "Freddy Krueger",
+      "Chucky",
+      "Ghostface"
+    ],
+    "hint": "earliest → latest"
+  },
+  "2027-05-01": {
+    "prompt": "Order these Triple Crown winners by year, earliest to latest",
+    "items": [
+      "War Admiral",
+      "Sir Barton",
+      "Seattle Slew",
+      "Secretariat",
+      "American Pharoah",
+      "Citation"
+    ],
+    "answer": [
+      "Sir Barton",
+      "War Admiral",
+      "Citation",
+      "Secretariat",
+      "Seattle Slew",
+      "American Pharoah"
+    ],
+    "hint": "earliest → latest"
+  },
+  "2027-05-02": {
+    "prompt": "Order these screen resolutions, lowest to highest",
+    "items": [
+      "720p",
+      "4K",
+      "480p",
+      "1080p",
+      "8K",
+      "1440p"
+    ],
+    "answer": [
+      "480p",
+      "720p",
+      "1080p",
+      "1440p",
+      "4K",
+      "8K"
+    ],
+    "hint": "lowest → highest"
+  },
+  "2027-05-03": {
+    "prompt": "Order these units of weight, lightest to heaviest",
+    "items": [
+      "Ton (US)",
+      "Stone",
+      "Pound",
+      "Ounce",
+      "Gram",
+      "Kilogram"
+    ],
+    "answer": [
+      "Gram",
+      "Ounce",
+      "Pound",
+      "Kilogram",
+      "Stone",
+      "Ton (US)"
+    ],
+    "hint": "lightest → heaviest"
+  },
+  "2027-05-04": {
+    "prompt": "Order these Star Wars characters by first film appearance, earliest to latest",
+    "items": [
+      "Count Dooku",
+      "Jar Jar Binks",
+      "Luke Skywalker",
+      "Ewoks",
+      "Yoda",
+      "Rey"
+    ],
+    "answer": [
+      "Luke Skywalker",
+      "Yoda",
+      "Ewoks",
+      "Jar Jar Binks",
+      "Count Dooku",
+      "Rey"
+    ],
+    "hint": "earliest → latest"
+  },
+  "2027-05-05": {
+    "prompt": "Order these marathons by first year run, oldest to newest",
+    "items": [
+      "Chicago",
+      "Boston",
+      "New York City",
+      "Tokyo",
+      "Berlin",
+      "London"
+    ],
+    "answer": [
+      "Boston",
+      "New York City",
+      "Berlin",
+      "Chicago",
+      "London",
+      "Tokyo"
+    ],
+    "hint": "oldest → newest"
+  },
+  "2027-05-06": {
+    "prompt": "Order these golf clubs by loft, lowest to highest",
+    "items": [
+      "Pitching wedge",
+      "Sand wedge",
+      "9-iron",
+      "5-iron",
+      "3-wood",
+      "Driver"
+    ],
+    "answer": [
+      "Driver",
+      "3-wood",
+      "5-iron",
+      "9-iron",
+      "Pitching wedge",
+      "Sand wedge"
+    ],
+    "hint": "lowest → highest"
+  },
+  "2027-05-07": {
+    "prompt": "Order these condiments by year introduced, oldest to newest",
+    "items": [
+      "Huy Fong sriracha",
+      "Hellmann's mayo",
+      "Tabasco",
+      "Heinz ketchup",
+      "Worcestershire sauce",
+      "French's mustard"
+    ],
+    "answer": [
+      "Worcestershire sauce",
+      "Tabasco",
+      "Heinz ketchup",
+      "French's mustard",
+      "Hellmann's mayo",
+      "Huy Fong sriracha"
+    ],
+    "hint": "oldest → newest"
+  },
+  "2027-05-08": {
+    "prompt": "Order these ice cream brands by founding year, oldest to newest",
+    "items": [
+      "Dairy Queen",
+      "Dippin' Dots",
+      "Häagen-Dazs",
+      "Ben & Jerry's",
+      "Breyers",
+      "Baskin-Robbins"
+    ],
+    "answer": [
+      "Breyers",
+      "Dairy Queen",
+      "Baskin-Robbins",
+      "Häagen-Dazs",
+      "Ben & Jerry's",
+      "Dippin' Dots"
+    ],
+    "hint": "oldest → newest"
+  },
+  "2027-05-09": {
+    "prompt": "Order these TV moms by their show's premiere year, earliest to latest",
+    "items": [
+      "Claire Dunphy",
+      "Lucy Ricardo",
+      "June Cleaver",
+      "Lorelai Gilmore",
+      "Marge Simpson",
+      "Carol Brady"
+    ],
+    "answer": [
+      "Lucy Ricardo",
+      "June Cleaver",
+      "Carol Brady",
+      "Marge Simpson",
+      "Lorelai Gilmore",
+      "Claire Dunphy"
+    ],
+    "hint": "earliest → latest"
+  },
+  "2027-05-10": {
+    "prompt": "Order these quantities, smallest to largest",
+    "items": [
+      "A million",
+      "A pair",
+      "A gross",
+      "A great gross",
+      "A score",
+      "A dozen"
+    ],
+    "answer": [
+      "A pair",
+      "A dozen",
+      "A score",
+      "A gross",
+      "A great gross",
+      "A million"
+    ],
+    "hint": "smallest → largest"
+  },
+  "2027-05-11": {
+    "prompt": "Order these LEGO themes by launch year, oldest to newest",
+    "items": [
+      "Technic",
+      "Bionicle",
+      "LEGO City",
+      "LEGO Star Wars",
+      "Ninjago",
+      "DUPLO"
+    ],
+    "answer": [
+      "DUPLO",
+      "Technic",
+      "LEGO Star Wars",
+      "Bionicle",
+      "LEGO City",
+      "Ninjago"
+    ],
+    "hint": "oldest → newest"
+  },
+  "2027-05-12": {
+    "prompt": "Order these comic strips by debut year, oldest to newest",
+    "items": [
+      "The Far Side",
+      "Calvin and Hobbes",
+      "Peanuts",
+      "Blondie",
+      "Dilbert",
+      "Garfield"
+    ],
+    "answer": [
+      "Blondie",
+      "Peanuts",
+      "Garfield",
+      "The Far Side",
+      "Calvin and Hobbes",
+      "Dilbert"
+    ],
+    "hint": "oldest → newest"
+  },
+  "2027-05-13": {
+    "prompt": "Order these movie robots by film debut, earliest to latest",
+    "items": [
+      "The T-800",
+      "WALL-E",
+      "R2-D2",
+      "Robby the Robot",
+      "Baymax",
+      "Maria (Metropolis)"
+    ],
+    "answer": [
+      "Maria (Metropolis)",
+      "Robby the Robot",
+      "R2-D2",
+      "The T-800",
+      "WALL-E",
+      "Baymax"
+    ],
+    "hint": "earliest → latest"
+  },
+  "2027-05-14": {
+    "prompt": "Order these Alfred Hitchcock films by release year, oldest to newest",
+    "items": [
+      "The Birds",
+      "Psycho",
+      "The 39 Steps",
+      "Vertigo",
+      "Rear Window",
+      "Rebecca"
+    ],
+    "answer": [
+      "The 39 Steps",
+      "Rebecca",
+      "Rear Window",
+      "Vertigo",
+      "Psycho",
+      "The Birds"
+    ],
+    "hint": "oldest → newest"
+  },
+  "2027-05-15": {
+    "prompt": "Order these Michael Jackson albums by release year, oldest to newest",
+    "items": [
+      "Bad",
+      "Dangerous",
+      "HIStory",
+      "Off the Wall",
+      "Invincible",
+      "Thriller"
+    ],
+    "answer": [
+      "Off the Wall",
+      "Thriller",
+      "Bad",
+      "Dangerous",
+      "HIStory",
+      "Invincible"
+    ],
+    "hint": "oldest → newest"
+  },
+  "2027-05-16": {
+    "prompt": "Order these flags by number of stars, fewest to most",
+    "items": [
+      "Australia",
+      "Vietnam",
+      "Brazil",
+      "China",
+      "United States",
+      "New Zealand"
+    ],
+    "answer": [
+      "Vietnam",
+      "New Zealand",
+      "China",
+      "Australia",
+      "Brazil",
+      "United States"
+    ],
+    "hint": "fewest → most"
+  },
+  "2027-05-17": {
+    "prompt": "Order these Legend of Zelda games by release year, oldest to newest",
+    "items": [
+      "A Link to the Past",
+      "Ocarina of Time",
+      "Breath of the Wild",
+      "Twilight Princess",
+      "The Wind Waker",
+      "The Legend of Zelda"
+    ],
+    "answer": [
+      "The Legend of Zelda",
+      "A Link to the Past",
+      "Ocarina of Time",
+      "The Wind Waker",
+      "Twilight Princess",
+      "Breath of the Wild"
+    ],
+    "hint": "oldest → newest"
+  },
+  "2027-05-18": {
+    "prompt": "Order these US cities by founding year, oldest to newest",
+    "items": [
+      "Chicago",
+      "New Orleans",
+      "St. Augustine",
+      "Santa Fe",
+      "Boston",
+      "San Francisco"
+    ],
+    "answer": [
+      "St. Augustine",
+      "Santa Fe",
+      "Boston",
+      "New Orleans",
+      "San Francisco",
+      "Chicago"
+    ],
+    "hint": "oldest → newest"
+  },
+  "2027-05-19": {
+    "prompt": "Order these canals by opening year, oldest to newest",
+    "items": [
+      "Panama Canal",
+      "Corinth Canal",
+      "Kiel Canal",
+      "Erie Canal",
+      "St. Lawrence Seaway",
+      "Suez Canal"
+    ],
+    "answer": [
+      "Erie Canal",
+      "Suez Canal",
+      "Corinth Canal",
+      "Kiel Canal",
+      "Panama Canal",
+      "St. Lawrence Seaway"
+    ],
+    "hint": "oldest → newest"
+  },
+  "2027-05-20": {
+    "prompt": "Order these countries by year of independence, earliest to latest",
+    "items": [
+      "Brazil",
+      "India",
+      "United States",
+      "Ghana",
+      "Haiti",
+      "Canada"
+    ],
+    "answer": [
+      "United States",
+      "Haiti",
+      "Brazil",
+      "Canada",
+      "India",
+      "Ghana"
+    ],
+    "hint": "earliest → latest"
+  },
+  "2027-05-21": {
+    "prompt": "Order these NASA programs by first crewed flight, earliest to latest",
+    "items": [
+      "Space Station crew",
+      "Mercury",
+      "Gemini",
+      "Space Shuttle",
+      "Apollo",
+      "Skylab"
+    ],
+    "answer": [
+      "Mercury",
+      "Gemini",
+      "Apollo",
+      "Skylab",
+      "Space Shuttle",
+      "Space Station crew"
+    ],
+    "hint": "earliest → latest"
+  },
+  "2027-05-22": {
+    "prompt": "Order these Beyoncé albums by release year, oldest to newest",
+    "items": [
+      "Lemonade",
+      "4",
+      "I Am... Sasha Fierce",
+      "Renaissance",
+      "Dangerously in Love",
+      "B'Day"
+    ],
+    "answer": [
+      "Dangerously in Love",
+      "B'Day",
+      "I Am... Sasha Fierce",
+      "4",
+      "Lemonade",
+      "Renaissance"
+    ],
+    "hint": "oldest → newest"
+  },
+  "2027-05-23": {
+    "prompt": "Order these programming languages by year created, oldest to newest",
+    "items": [
+      "Java",
+      "C++",
+      "Python",
+      "FORTRAN",
+      "C",
+      "BASIC"
+    ],
+    "answer": [
+      "FORTRAN",
+      "BASIC",
+      "C",
+      "C++",
+      "Python",
+      "Java"
+    ],
+    "hint": "oldest → newest"
+  },
+  "2027-05-24": {
+    "prompt": "Order these Windows versions by release year, oldest to newest",
+    "items": [
+      "Windows 11",
+      "Windows 7",
+      "Windows Vista",
+      "Windows 10",
+      "Windows 95",
+      "Windows XP"
+    ],
+    "answer": [
+      "Windows 95",
+      "Windows XP",
+      "Windows Vista",
+      "Windows 7",
+      "Windows 10",
+      "Windows 11"
+    ],
+    "hint": "oldest → newest"
+  },
+  "2027-05-25": {
+    "prompt": "Order these Google products by launch year, oldest to newest",
+    "items": [
+      "Google Maps",
+      "Google Drive",
+      "Google Search",
+      "Google Images",
+      "Google Photos",
+      "Chrome"
+    ],
+    "answer": [
+      "Google Search",
+      "Google Images",
+      "Google Maps",
+      "Chrome",
+      "Google Drive",
+      "Google Photos"
+    ],
+    "hint": "oldest → newest"
+  },
+  "2027-05-26": {
+    "prompt": "Order these Charles Dickens novels by publication year, oldest to newest",
+    "items": [
+      "A Tale of Two Cities",
+      "Great Expectations",
+      "A Christmas Carol",
+      "Bleak House",
+      "David Copperfield",
+      "Oliver Twist"
+    ],
+    "answer": [
+      "Oliver Twist",
+      "A Christmas Carol",
+      "David Copperfield",
+      "Bleak House",
+      "A Tale of Two Cities",
+      "Great Expectations"
+    ],
+    "hint": "oldest → newest"
+  },
+  "2027-05-27": {
+    "prompt": "Order these Founding Fathers by birth year, oldest to youngest",
+    "items": [
+      "John Adams",
+      "George Washington",
+      "Alexander Hamilton",
+      "James Madison",
+      "Benjamin Franklin",
+      "Thomas Jefferson"
+    ],
+    "answer": [
+      "Benjamin Franklin",
+      "George Washington",
+      "John Adams",
+      "Thomas Jefferson",
+      "James Madison",
+      "Alexander Hamilton"
+    ],
+    "hint": "oldest → youngest"
+  },
+  "2027-05-28": {
+    "prompt": "Order these Looney Tunes characters by debut year, earliest to latest",
+    "items": [
+      "Bugs Bunny",
+      "Road Runner",
+      "Sylvester",
+      "Porky Pig",
+      "Daffy Duck",
+      "Tweety"
+    ],
+    "answer": [
+      "Porky Pig",
+      "Daffy Duck",
+      "Bugs Bunny",
+      "Tweety",
+      "Sylvester",
+      "Road Runner"
+    ],
+    "hint": "earliest → latest"
+  },
+  "2027-05-29": {
+    "prompt": "Order these cookies by year introduced, oldest to newest",
+    "items": [
+      "Animal Crackers",
+      "Nutter Butter",
+      "Oreo",
+      "Chips Ahoy!",
+      "Milano",
+      "Fig Newtons"
+    ],
+    "answer": [
+      "Fig Newtons",
+      "Animal Crackers",
+      "Oreo",
+      "Milano",
+      "Chips Ahoy!",
+      "Nutter Butter"
+    ],
+    "hint": "oldest → newest"
+  },
+  "2027-05-30": {
+    "prompt": "Order these coffee chains by founding year, oldest to newest",
+    "items": [
+      "Tim Hortons",
+      "Starbucks",
+      "Blue Bottle",
+      "Dunkin'",
+      "Caribou Coffee",
+      "Peet's Coffee"
+    ],
+    "answer": [
+      "Dunkin'",
+      "Tim Hortons",
+      "Peet's Coffee",
+      "Starbucks",
+      "Caribou Coffee",
+      "Blue Bottle"
+    ],
+    "hint": "oldest → newest"
+  },
+  "2027-05-31": {
+    "prompt": "Order these sitcoms by premiere year, earliest to latest",
+    "items": [
+      "Brooklyn Nine-Nine",
+      "Seinfeld",
+      "The Office (US)",
+      "Ted Lasso",
+      "Parks and Recreation",
+      "Friends"
+    ],
+    "answer": [
+      "Seinfeld",
+      "Friends",
+      "The Office (US)",
+      "Parks and Recreation",
+      "Brooklyn Nine-Nine",
+      "Ted Lasso"
+    ],
+    "hint": "earliest → latest"
+  },
+  "2027-06-01": {
+    "prompt": "Order these science fiction novels by publication year, oldest to newest",
+    "items": [
+      "Nineteen Eighty-Four",
+      "Dune",
+      "Frankenstein",
+      "Fahrenheit 451",
+      "Brave New World",
+      "The Time Machine"
+    ],
+    "answer": [
+      "Frankenstein",
+      "The Time Machine",
+      "Brave New World",
+      "Nineteen Eighty-Four",
+      "Fahrenheit 451",
+      "Dune"
+    ],
+    "hint": "oldest → newest"
+  },
+  "2027-06-02": {
+    "prompt": "Order these fantasy series by first book, earliest to latest",
+    "items": [
+      "Earthsea",
+      "Harry Potter",
+      "Discworld",
+      "The Hobbit",
+      "Narnia",
+      "Percy Jackson"
+    ],
+    "answer": [
+      "The Hobbit",
+      "Narnia",
+      "Earthsea",
+      "Discworld",
+      "Harry Potter",
+      "Percy Jackson"
+    ],
+    "hint": "earliest → latest"
+  },
+  "2027-06-03": {
+    "prompt": "Order these Stanley Kubrick films by release year, oldest to newest",
+    "items": [
+      "Dr. Strangelove",
+      "A Clockwork Orange",
+      "2001: A Space Odyssey",
+      "The Shining",
+      "Spartacus",
+      "Paths of Glory"
+    ],
+    "answer": [
+      "Paths of Glory",
+      "Spartacus",
+      "Dr. Strangelove",
+      "2001: A Space Odyssey",
+      "A Clockwork Orange",
+      "The Shining"
+    ],
+    "hint": "oldest → newest"
+  },
+  "2027-06-04": {
+    "prompt": "Order these Tim Burton films by release year, oldest to newest",
+    "items": [
+      "Alice in Wonderland",
+      "Ed Wood",
+      "Sleepy Hollow",
+      "Edward Scissorhands",
+      "Corpse Bride",
+      "Beetlejuice"
+    ],
+    "answer": [
+      "Beetlejuice",
+      "Edward Scissorhands",
+      "Ed Wood",
+      "Sleepy Hollow",
+      "Corpse Bride",
+      "Alice in Wonderland"
+    ],
+    "hint": "oldest → newest"
+  },
+  "2027-06-05": {
+    "prompt": "Order these Martin Scorsese films by release year, oldest to newest",
+    "items": [
+      "The Irishman",
+      "Taxi Driver",
+      "Goodfellas",
+      "Raging Bull",
+      "Casino",
+      "The Departed"
+    ],
+    "answer": [
+      "Taxi Driver",
+      "Raging Bull",
+      "Goodfellas",
+      "Casino",
+      "The Departed",
+      "The Irishman"
+    ],
+    "hint": "oldest → newest"
+  },
+  "2027-06-06": {
+    "prompt": "Order these boy bands by year formed, earliest to latest",
+    "items": [
+      "New Kids on the Block",
+      "New Edition",
+      "The Jackson 5",
+      "NSYNC",
+      "One Direction",
+      "Backstreet Boys"
+    ],
+    "answer": [
+      "The Jackson 5",
+      "New Edition",
+      "New Kids on the Block",
+      "Backstreet Boys",
+      "NSYNC",
+      "One Direction"
+    ],
+    "hint": "earliest → latest"
+  },
+  "2027-06-07": {
+    "prompt": "Order these music formats by year introduced, oldest to newest",
+    "items": [
+      "Compact disc",
+      "Cassette tape",
+      "MP3",
+      "Spotify",
+      "Vinyl LP",
+      "iPod"
+    ],
+    "answer": [
+      "Vinyl LP",
+      "Cassette tape",
+      "Compact disc",
+      "MP3",
+      "iPod",
+      "Spotify"
+    ],
+    "hint": "oldest → newest"
+  },
+  "2027-06-08": {
+    "prompt": "Order these living things by chromosome count, fewest to most",
+    "items": [
+      "Pea plant",
+      "Chicken",
+      "Goldfish",
+      "Human",
+      "Horse",
+      "Fruit fly"
+    ],
+    "answer": [
+      "Fruit fly",
+      "Pea plant",
+      "Human",
+      "Horse",
+      "Chicken",
+      "Goldfish"
+    ],
+    "hint": "fewest → most"
+  },
+  "2027-06-09": {
+    "prompt": "Order these egg sizes, smallest to largest",
+    "items": [
+      "Medium",
+      "Small",
+      "Jumbo",
+      "Peewee",
+      "Large",
+      "Extra large"
+    ],
+    "answer": [
+      "Peewee",
+      "Small",
+      "Medium",
+      "Large",
+      "Extra large",
+      "Jumbo"
+    ],
+    "hint": "smallest → largest"
+  },
+  "2027-06-10": {
+    "prompt": "Order these phases of the Moon, starting from the new moon",
+    "items": [
+      "First quarter",
+      "Waxing gibbous",
+      "Waning gibbous",
+      "New moon",
+      "Full moon",
+      "Waxing crescent"
+    ],
+    "answer": [
+      "New moon",
+      "Waxing crescent",
+      "First quarter",
+      "Waxing gibbous",
+      "Full moon",
+      "Waning gibbous"
+    ],
+    "hint": "first → last in the cycle"
+  },
+  "2027-06-11": {
+    "prompt": "Order these birthstones by calendar month, earliest to latest",
+    "items": [
+      "Ruby",
+      "Aquamarine",
+      "Emerald",
+      "Garnet",
+      "Diamond",
+      "Amethyst"
+    ],
+    "answer": [
+      "Garnet",
+      "Amethyst",
+      "Aquamarine",
+      "Diamond",
+      "Emerald",
+      "Ruby"
+    ],
+    "hint": "earliest → latest"
+  },
+  "2027-06-12": {
+    "prompt": "Order these Chinese zodiac animals by cycle order, first to last",
+    "items": [
+      "Monkey",
+      "Horse",
+      "Tiger",
+      "Dog",
+      "Rat",
+      "Dragon"
+    ],
+    "answer": [
+      "Rat",
+      "Tiger",
+      "Dragon",
+      "Horse",
+      "Monkey",
+      "Dog"
+    ],
+    "hint": "first → last"
+  },
+  "2027-06-13": {
+    "prompt": "Order these holidays by calendar date, earliest to latest",
+    "items": [
+      "Veterans Day",
+      "Earth Day",
+      "Flag Day",
+      "Labor Day",
+      "Cinco de Mayo",
+      "Groundhog Day"
+    ],
+    "answer": [
+      "Groundhog Day",
+      "Earth Day",
+      "Cinco de Mayo",
+      "Flag Day",
+      "Labor Day",
+      "Veterans Day"
+    ],
+    "hint": "earliest → latest"
+  },
+  "2027-06-14": {
+    "prompt": "Order these Olympians by their first Olympics, earliest to latest",
+    "items": [
+      "Simone Biles",
+      "Carl Lewis",
+      "Jesse Owens",
+      "Michael Phelps",
+      "Nadia Comăneci",
+      "Mark Spitz"
+    ],
+    "answer": [
+      "Jesse Owens",
+      "Mark Spitz",
+      "Nadia Comăneci",
+      "Carl Lewis",
+      "Michael Phelps",
+      "Simone Biles"
+    ],
+    "hint": "earliest → latest"
+  },
+  "2027-06-15": {
+    "prompt": "Order these state high points by elevation, lowest to highest",
+    "items": [
+      "Iowa",
+      "Colorado",
+      "Texas",
+      "Alaska",
+      "Florida",
+      "New York"
+    ],
+    "answer": [
+      "Florida",
+      "Iowa",
+      "New York",
+      "Texas",
+      "Colorado",
+      "Alaska"
+    ],
+    "hint": "lowest → highest"
+  },
+  "2027-06-16": {
+    "prompt": "Order these ancient landmarks by when they were built, earliest to latest",
+    "items": [
+      "Parthenon",
+      "Great Pyramid of Giza",
+      "Machu Picchu",
+      "Taj Mahal",
+      "Colosseum",
+      "Stonehenge"
+    ],
+    "answer": [
+      "Stonehenge",
+      "Great Pyramid of Giza",
+      "Parthenon",
+      "Colosseum",
+      "Machu Picchu",
+      "Taj Mahal"
+    ],
+    "hint": "earliest → latest"
+  },
+  "2027-06-17": {
+    "prompt": "Order these famous women by birth year, earliest to latest",
+    "items": [
+      "Amelia Earhart",
+      "Cleopatra",
+      "Joan of Arc",
+      "Malala Yousafzai",
+      "Marie Curie",
+      "Rosa Parks"
+    ],
+    "answer": [
+      "Cleopatra",
+      "Joan of Arc",
+      "Marie Curie",
+      "Amelia Earhart",
+      "Rosa Parks",
+      "Malala Yousafzai"
+    ],
+    "hint": "earliest → latest"
+  },
+  "2027-06-18": {
+    "prompt": "Order these alphabets by number of letters, fewest to most",
+    "items": [
+      "Greek",
+      "Italian",
+      "English",
+      "Arabic",
+      "Russian",
+      "Hawaiian"
+    ],
+    "answer": [
+      "Hawaiian",
+      "Italian",
+      "Greek",
+      "English",
+      "Arabic",
+      "Russian"
+    ],
+    "hint": "fewest → most"
+  },
+  "2027-06-19": {
+    "prompt": "Order these civil rights milestones chronologically, earliest to latest",
+    "items": [
+      "March on Washington",
+      "Obama elected",
+      "Emancipation Proclamation",
+      "Voting Rights Act",
+      "First Juneteenth",
+      "Brown v. Board"
+    ],
+    "answer": [
+      "Emancipation Proclamation",
+      "First Juneteenth",
+      "Brown v. Board",
+      "March on Washington",
+      "Voting Rights Act",
+      "Obama elected"
+    ],
+    "hint": "earliest → latest"
+  },
+  "2027-06-20": {
+    "prompt": "Order these TV dads by their show's premiere year, earliest to latest",
+    "items": [
+      "Bandit Heeler",
+      "Cliff Huxtable",
+      "Homer Simpson",
+      "Mike Brady",
+      "Andy Taylor",
+      "Phil Dunphy"
+    ],
+    "answer": [
+      "Andy Taylor",
+      "Mike Brady",
+      "Cliff Huxtable",
+      "Homer Simpson",
+      "Phil Dunphy",
+      "Bandit Heeler"
+    ],
+    "hint": "earliest → latest"
+  },
+  "2027-06-21": {
+    "prompt": "Order these computing milestones chronologically, earliest to latest",
+    "items": [
+      "Google founded",
+      "IBM PC",
+      "ENIAC computer",
+      "First email",
+      "World Wide Web goes public",
+      "Apple II"
+    ],
+    "answer": [
+      "ENIAC computer",
+      "First email",
+      "Apple II",
+      "IBM PC",
+      "World Wide Web goes public",
+      "Google founded"
+    ],
+    "hint": "earliest → latest"
+  },
+  "2027-06-22": {
+    "prompt": "Order these Netflix series by premiere year, earliest to latest",
+    "items": [
+      "Narcos",
+      "Bridgerton",
+      "House of Cards",
+      "Adolescence",
+      "Wednesday",
+      "Ozark"
+    ],
+    "answer": [
+      "House of Cards",
+      "Narcos",
+      "Ozark",
+      "Bridgerton",
+      "Wednesday",
+      "Adolescence"
+    ],
+    "hint": "earliest → latest"
+  },
+  "2027-06-23": {
+    "prompt": "Order these HBO series by premiere year, earliest to latest",
+    "items": [
+      "Succession",
+      "The Sopranos",
+      "Game of Thrones",
+      "Entourage",
+      "The Wire",
+      "The Last of Us"
+    ],
+    "answer": [
+      "The Sopranos",
+      "The Wire",
+      "Entourage",
+      "Game of Thrones",
+      "Succession",
+      "The Last of Us"
+    ],
+    "hint": "earliest → latest"
+  },
+  "2027-06-24": {
+    "prompt": "Order these NBA stars by draft year, earliest to latest",
+    "items": [
+      "Magic Johnson",
+      "LeBron James",
+      "Stephen Curry",
+      "Kobe Bryant",
+      "Michael Jordan",
+      "Kareem Abdul-Jabbar"
+    ],
+    "answer": [
+      "Kareem Abdul-Jabbar",
+      "Magic Johnson",
+      "Michael Jordan",
+      "Kobe Bryant",
+      "LeBron James",
+      "Stephen Curry"
+    ],
+    "hint": "earliest → latest"
+  },
+  "2027-06-25": {
+    "prompt": "Order these TV game shows by premiere year, earliest to latest",
+    "items": [
+      "Wheel of Fortune",
+      "Jeopardy!",
+      "Password",
+      "Millionaire (US)",
+      "Deal or No Deal (US)",
+      "Twenty One"
+    ],
+    "answer": [
+      "Twenty One",
+      "Password",
+      "Jeopardy!",
+      "Wheel of Fortune",
+      "Millionaire (US)",
+      "Deal or No Deal (US)"
+    ],
+    "hint": "earliest → latest"
+  },
+  "2027-06-26": {
+    "prompt": "Order these divers by maximum depth, shallowest to deepest",
+    "items": [
+      "Cuvier's beaked whale",
+      "Sperm whale",
+      "Emperor penguin",
+      "Free-diving record",
+      "Leatherback turtle",
+      "Recreational scuba"
+    ],
+    "answer": [
+      "Recreational scuba",
+      "Free-diving record",
+      "Emperor penguin",
+      "Leatherback turtle",
+      "Sperm whale",
+      "Cuvier's beaked whale"
+    ],
+    "hint": "shallowest → deepest"
+  },
+  "2027-06-27": {
+    "prompt": "Order these famous trains by first service, earliest to latest",
+    "items": [
+      "Japan's Shinkansen",
+      "Orient Express",
+      "Amtrak's Acela",
+      "Eurostar",
+      "France's TGV",
+      "Trans-Siberian Railway"
+    ],
+    "answer": [
+      "Orient Express",
+      "Trans-Siberian Railway",
+      "Japan's Shinkansen",
+      "France's TGV",
+      "Eurostar",
+      "Amtrak's Acela"
+    ],
+    "hint": "earliest → latest"
+  },
+  "2027-06-28": {
+    "prompt": "Order these microscopic objects by width, smallest to largest",
+    "items": [
+      "Red blood cell",
+      "Bacterium",
+      "Human hair",
+      "DNA strand",
+      "Atom",
+      "Flu virus"
+    ],
+    "answer": [
+      "Atom",
+      "DNA strand",
+      "Flu virus",
+      "Bacterium",
+      "Red blood cell",
+      "Human hair"
+    ],
+    "hint": "smallest → largest"
+  },
+  "2027-06-29": {
+    "prompt": "Order these toy crazes by year they hit stores, earliest to latest",
+    "items": [
+      "Etch A Sketch",
+      "Rubik's Cube",
+      "Hula Hoop",
+      "Furby",
+      "Cabbage Patch Kids",
+      "Fidget spinner"
+    ],
+    "answer": [
+      "Hula Hoop",
+      "Etch A Sketch",
+      "Rubik's Cube",
+      "Cabbage Patch Kids",
+      "Furby",
+      "Fidget spinner"
+    ],
+    "hint": "earliest → latest"
+  },
+  "2027-06-30": {
+    "prompt": "Order these world cups by first tournament, earliest to latest",
+    "items": [
+      "FIBA Basketball World Cup",
+      "FIFA World Cup",
+      "World Baseball Classic",
+      "FIFA Women's World Cup",
+      "Cricket World Cup",
+      "Rugby World Cup"
+    ],
+    "answer": [
+      "FIFA World Cup",
+      "FIBA Basketball World Cup",
+      "Cricket World Cup",
+      "Rugby World Cup",
+      "FIFA Women's World Cup",
+      "World Baseball Classic"
     ],
     "hint": "earliest → latest"
   }
