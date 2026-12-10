@@ -3,6 +3,7 @@ import { IconClose, IconTarget, IconClipboard, IconCheckmark, IconLeaderboard } 
 import { copyToClipboard } from '../utils/shareAll';
 import { msUntilNextEtMidnight } from '../utils/game';
 import styles from './WinScreen.module.css';
+import { withLink } from '../utils/shareLink';
 
 function getTimeToMidnight() {
   const diff = msUntilNextEtMidnight();
@@ -33,7 +34,7 @@ export default function WinScreen({ gameStatus, attempts, answer, lastGuess, gen
     const text = generateShareText();
     if (navigator.share) {
       try {
-        await navigator.share({ text });
+        await navigator.share({ text: withLink(text) });
         return;
       } catch {
         // User cancelled or share failed, fall through to clipboard
