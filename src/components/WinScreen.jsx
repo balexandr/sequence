@@ -4,6 +4,7 @@ import { copyToClipboard } from '../utils/shareAll';
 import { msUntilNextEtMidnight } from '../utils/game';
 import styles from './WinScreen.module.css';
 import { withLink } from '../utils/shareLink';
+import PlayNext from './PlayNext';
 
 function getTimeToMidnight() {
   const diff = msUntilNextEtMidnight();
@@ -154,6 +155,7 @@ export default function WinScreen({ gameStatus, attempts, answer, lastGuess, gen
           </button>
         )}
 
+        <PlayNext current="sequence" />
         <div className={styles.countdown}>
           <span className={styles.countdownLabel}>Next puzzle in</span>
           <span className={styles.countdownTime}>
