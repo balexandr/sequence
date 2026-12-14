@@ -31,7 +31,7 @@ export default function StatsScreen({ stats, winPct, history, maxAttempts, onClo
           </div>
           <div className={styles.statCard}>
             <span className={styles.statValue}>{stats.maxStreak}</span>
-            <span className={styles.statLabel}>Max</span>
+            <span className={styles.statLabel}>Best streak</span>
           </div>
         </div>
 

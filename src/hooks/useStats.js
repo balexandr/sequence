@@ -1,5 +1,6 @@
-import { useState, useCallback } from 'react';
+import { useState, useCallback, useEffect } from 'react';
 import { getDefaultStats, applyGameResult, resetStaleStreak, winPercent, getTodayKey } from '../utils/game';
+import { syncStats, mergeStats } from '../lib/statsSync';
 
 const STATS_KEY = 'sequence-stats';
 const HISTORY_KEY = 'sequence-history';
@@ -37,6 +38,21 @@ function save(key, value) {
 export function useStats() {
   const [stats, setStats] = useState(loadStats);
   const [history, setHistory] = useState(loadHistory);
+
+  // Signed in: fold in this game's account history so streaks follow the
+  // player across devices (hub STATS_SYNC_DESIGN.md).
+  useEffect(() => {
+    let live = true;
+    syncStats('sequence').then((server) => {
+      if (!live || !server) return;
+      setStats((prev) => {
+        const next = mergeStats(prev, server);
+        if (next !== prev) save(STATS_KEY, next);
+        return next;
+      });
+    });
+    return () => { live = false; };
+  }, []);
 
   const recordGame = useCallback((dateKey, won, attemptNumber, attempts) => {
     setStats((prev) => {
